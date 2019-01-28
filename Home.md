@@ -1,4 +1,4 @@
-# Paper cutting machine
+![](https://user-images.githubusercontent.com/46916791/51816533-f7692480-22ec-11e9-8ef5-250e5bc43548.jpg)# Paper cutting machine
 # Introduction:
 Nowadays we require much of our things to be done with ease and more rapidly.With the advancement in science and technology we live in more sophisticated and comfortable environment.one of the advancement of technological field is the paper cutting machine.paper cutters similar to those of today's were patented in 1844 and 1852 by Gulillaume Massiquot.they have been around since the late 1830's, when in 1837 Thirault built a model with a fixed blade to a flat surface.Since the middle of 19th century,considerable improvements have been made by Fomm and Krause of Germany,Furnival in England,and oswego and seybold in the united states.paper cutting machine using geneva mechanism is one of the advancements in which paper can be cut with more precise and sophisticated way,thus making it a more popular and convenient device of today's era.[
 
