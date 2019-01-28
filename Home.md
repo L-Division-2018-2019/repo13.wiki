@@ -4,8 +4,7 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 # Earlier paper cutting machines:
              
-       ![](https://user-images.githubusercontent.com/46916791/51820574-3baff100-22fc-11e9-9bb0-e1b96525d557.jpg)    
-          
+       
 # Advantages of geneva mechanism:
 1)Geneva mechanism may be the simplest and least expensive of all mechanism.[1]
 2)They come in  a wide variety of sizes,ranging from those used in instruments,to those used in machine tools.[1]
