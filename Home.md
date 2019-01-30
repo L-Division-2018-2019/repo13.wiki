@@ -50,7 +50,7 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 # Working of paper cutting machine:
 the machine uses 12V motor in order to drive the entire system.shaft is used and is in turn connected to the motor.this shaft has a connected rod which is connected to a scissor in order to cut the paper.The motor shaft is connected to a sprocket which is in turn connected by a chain to another sprocket.this sprocket is connected to geneva mechanism wheel.
 this wheel is used to drive the roller which rolls the paper towards the scissor.the z-shaped rod is connected to the scissor to cut the paper at equal intervals and of proper length.system uses a supporting frame that maintains proper co-ordination between the roller and the scissor.[1]
-  ![](https://nt.com/46user-images.githubuserconte916791/51959470-7f306980-247a-11e9-9af3-bf041c52b865.jpg)                                         
+  ![](https://user-images.githubusercontent.com/46916791/51959613-39c06c00-247b-11e9-9b66-c4735cfdbbf0.jpg)                                       
                                       
 
                                             
