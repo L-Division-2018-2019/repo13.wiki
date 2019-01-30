@@ -17,8 +17,9 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 # existing solution to the problem:
 1)craft scissors.[2]
 ![](https://user-images.githubusercontent.com/46916791/51958978-78a0f280-2478-11e9-99b6-a3681b2435a4.jpg)
-2)Guillitone paper cutter.[2]
+
 ![](https://user-images.githubusercontent.com/46916791/51959158-1a284400-2479-11e9-8920-c887d176dc27.jpg)
+2)guiillitone paper cutter.[2]
 3)rotary cutter.[2]
 ![](https://user-images.githubusercontent.com/46916791/51959377-0c26f300-247a-11e9-8915-15d8b2fe36e4.jpeg)
 
