@@ -17,12 +17,12 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 ## existing solution to the problem:
 
-### semi-automatic paper cutting machine:
+*  semi-automatic paper cutting machine:
       It is high speed paper cutting machine having a knife with preferrable change in the positions.knife can be adjusted at the desired accuracy by the means of eccentric levers.A high speed and fine adjustment is provided to the back gauge for accurate and parallel cutting.A multi disc clutch is one of most revolutionary design,transmits positive sleepless drive with minimum maintenance.A belt guard is provided to avoid any accident during operation of the machine.A steel measuring tape can be read through magnifying glass.glass free illumination is provided for cutting line precisely.
 
 
 
-### standard PC-P430 desktop paper cutter:
+*  standard PC-P430 desktop paper cutter:
     This device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time .The cutter is equipped with front and rear safety covers. The front cover includes a safety switch to prevent unsafe operation. this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.the power key is used to prevent the user access.the backgauge position can be adjusted using this rotary handle.this device works on backgauge work mechanism in which sheets longer than 12.5 inches can be cut.cut cycles are indicated on a digital counter to have control over the cutting knife.double lead screw system ensures accurate cutting of the paper.an automatic clamping press stimulates the working of the blade.[4]
 
 
