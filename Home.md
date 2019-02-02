@@ -84,8 +84,6 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 ## References:
 * [1].https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 
-* [2].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
-
 * [3].H.V.Sunil (2017)  automatic paper cutting machine using geneva mechanism.Retrieved from  
       http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 * [4].https://spiralbinding.com/p/101563/Electric-Paper-Cutters/Standard-PC-P430-Desktop-Paper-Cutter
