@@ -17,11 +17,15 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 # existing solution to the problem:
 
-1)craft scissors.[2]
+1)semi-automatic paper cutting machine:
+      It is high speed paper cutting machine having a knife with preferrable change in the positions.knife can be adjusted at the desired accuracy by the means of eccentric levers.A high speed and fine adjustment is provided to the back gauge for accurate and parallel cutting.A multi disc clutch is of most revolutionary design,transmits positive sleepless drive with minimum maintenance.A belt guard is provided to avoid any accident during operation of the machine.A steel measuring tape can be read through magnifying glass,glass free illumination is provided for cutting line. 
+components involved:
 
-2)guiillitone paper cutter.[2]
 
-3)rotary cutter.[2]
+
+2)standard PC-P430 desktop paper cutter:
+
+
 
 # working principle of paper cutting machine using geneva mechanism:
 
