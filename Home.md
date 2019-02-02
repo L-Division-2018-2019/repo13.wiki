@@ -24,6 +24,7 @@ components involved:
 
 
 2)standard PC-P430 desktop paper cutter:
+    this device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time and it is able to cut the paper that is upto 17 inches wide.this device is equipped with a backgauge which contains a handle that can be tweaked.this device has a keylock to prevent unauthorized use.secondly there is also a safety cover where paper is supposed to be cut.unless safety cover is brought down the blades does not start functioning properly.this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.
 
 
 
