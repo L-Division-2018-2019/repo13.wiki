@@ -1,6 +1,6 @@
  # Paper cutting machine:
 ##  Introduction:
-Nowadays we require much of our things to be done with ease and more rapidly.With the advancement in science and technology we live in more sophisticated and comfortable environment.one of the advancement of technological field is the paper cutting machine.paper cutters similar to those of today's were patented in 1844 and 1852 by Gulillaume Massiquot.they have been around since the late 1830's, when in 1837 Thirault built a model with a fixed blade to a flat surface.Since the middle of 19th century,considerable improvements have been made by Fomm and Krause of Germany,Furnival in England,and oswego and seybold in the united states.paper cutting machine using geneva mechanism is one of the advancements in which paper can be cut with more precise and sophisticated way,thus making it a more popular and convenient device of today's era.[
+Nowadays we require much of our things to be done with ease and more rapidly.With the advancement in science and technology we live in more sophisticated and comfortable environment.one of the advancement of technological field is the paper cutting machine.paper cutters similar to those of today's were patented in 1844 and 1852 by Gulillaume Massiquot.they have been around since the late 1830's, when in 1837 Thirault built a model with a fixed blade to a flat surface.Since the middle of 19th century,considerable improvements have been made by Fomm and Krause of Germany,Furnival in England,and oswego and seybold in the united states.paper cutting machine using geneva mechanism is one of the advancements in which paper can be cut with more precise and sophisticated way,thus making it a more popular and convenient device of today's era.[6]
 
 ##  Earlier paper cutting machines:
 
@@ -18,13 +18,12 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 ## existing solution to the problem:
 
 1)semi-automatic paper cutting machine:
-      It is high speed paper cutting machine having a knife with preferrable change in the positions.knife can be adjusted at the desired accuracy by the means of eccentric levers.A high speed and fine adjustment is provided to the back gauge for accurate and parallel cutting.A multi disc clutch is of most revolutionary design,transmits positive sleepless drive with minimum maintenance.A belt guard is provided to avoid any accident during operation of the machine.A steel measuring tape can be read through magnifying glass,glass free illumination is provided for cutting line. 
-components involved:
+      It is high speed paper cutting machine having a knife with preferrable change in the positions.knife can be adjusted at the desired accuracy by the means of eccentric levers.A high speed and fine adjustment is provided to the back gauge for accurate and parallel cutting.A multi disc clutch is one of most revolutionary design,transmits positive sleepless drive with minimum maintenance.A belt guard is provided to avoid any accident during operation of the machine.A steel measuring tape can be read through magnifying glass.glass free illumination is provided for cutting line precisely.
 
 
 
-2)standard PC-P430 desktop paper cutter:
-    this device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time and it is able to cut the paper that is upto 17 inches wide.this device is equipped with a backgauge which contains a handle that can be tweaked.this device has a keylock to prevent unauthorized use.secondly there is also a safety cover where paper is supposed to be cut.unless safety cover is brought down the blades does not start functioning properly.this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.
+2)standard PC-P430 desktop paper cutter:[4].
+    this device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time and it is able to cut papers .this device has a keylock to prevent unauthorized use.The cutter is equipped with front and rear safety covers. The front cover includes a safety switch to prevent unsafe operation. this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.
 
 
 
@@ -88,9 +87,7 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 * [2].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
 
 * [3].H.V.Sunil (2017)  automatic paper cutting machine using geneva mechanism.Retrieved from  http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
-
-* [4].https://www.thesprucecrafts.com/craft-cutting-tools-1103996* 
-
+* [4].https://spiralbinding.com/p/101563/Electric-Paper-Cutters/Standard-PC-P430-Desktop-Paper-Cutter
 * [5].https://www.slideshare.net/KapilGaba2/geneva-mechanism-ppt
 
 * [6].https://en.wikipedia.org/wiki/Paper_cutter
