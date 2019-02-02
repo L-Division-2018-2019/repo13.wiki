@@ -8,11 +8,11 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 # Advantages of geneva mechanism:
 
-1)Geneva mechanism may be the simplest and least expensive of all mechanism.[1]
-2)They come in  a wide variety of sizes,ranging from those used in instruments,to those used in machine tools.[1]
-3)they help in equal length paper cutting.[1]
-4)Fully automatic machine.[5]
-5)they are small and portable machine.[5].
+* Geneva mechanism may be the simplest and least expensive of all mechanism.[1]
+* They come in  a wide variety of sizes,ranging from those used in instruments,to those used in machine tools.[1]
+* they help in equal length paper cutting.[1]
+* Fully automatic machine.[5]
+* they are small and portable machine.[5].
 
 
 # existing solution to the problem:
@@ -32,26 +32,26 @@ components involved:
 
 ## working of individual components:
 
-1)12V motor(power supply)-it helps to drive the whole system.it's operation is based on simple electromagnetism principles.
+* 12V motor(power supply)-it helps to drive the whole system.it's operation is based on simple electromagnetism principles.
 it is connected to the sprockets via shaft which helps in rotatory motion of the sprockets.[3]
 
 
-2)sprockets-they are used for the power transmission between two shafts and  through the roller chain.and in fact they are used to drive the rollers.[3]
+* sprockets-they are used for the power transmission between two shafts and  through the roller chain.and in fact they are used to drive the rollers.[3]
 
 
-3)geneva wheel-it is a four slot driven wheel.the wheel rotates in steps of 90 degees.thus the wheel pauses and completes one revolution at 4 different angular positions.it also helps in processing the paper through the help of a roller.[3]
+* geneva wheel-it is a four slot driven wheel.the wheel rotates in steps of 90 degees.thus the wheel pauses and completes one revolution at 4 different angular positions.it also helps in processing the paper through the help of a roller.[3]
 
-4)rollers-rollers are used to process the paper that has to be cut in proper order.these are driven by geneva wheel.[3]
+* rollers-rollers are used to process the paper that has to be cut in proper order.these are driven by geneva wheel.[3]
 
-5)supporting frame-the supporting frame is the metal base which holds the system in proper orientation.[3]
+* supporting frame-the supporting frame is the metal base which holds the system in proper orientation.[3]
 
-6)scissors or cutting blade-these are used to cut the paper in precise order.[3]
+* scissors or cutting blade-these are used to cut the paper in precise order.[3]
 
-7)chain-it is used for constant rotatory motion of sprockets.[3]
+* chain-it is used for constant rotatory motion of sprockets.[3]
 
-8)shafts-they are used to connect the rollers and other components in proper orientation.[3]
+* shafts-they are used to connect the rollers and other components in proper orientation.[3]
 
-9)screws.-they are used to connect all the components in proper orientation.[3]
+* screws.-they are used to connect all the components in proper orientation.[3]
 
  
 
@@ -83,15 +83,15 @@ Table 1.1:
 
 
 References:
-[1].https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
+* [1].https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 
-[2].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
+* [2].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
 
-[3].H.V.Sunil (2017)  automatic paper cutting machine using geneva mechanism.Retrieved from http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
+* [3].H.V.Sunil (2017)  automatic paper cutting machine using geneva mechanism.Retrieved from  http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 
-[4].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
+* [4].https://www.thesprucecrafts.com/craft-cutting-tools-1103996* 
 
-[5].https://www.slideshare.net/KapilGaba2/geneva-mechanism-ppt
+* [5].https://www.slideshare.net/KapilGaba2/geneva-mechanism-ppt
 
-[6].https://en.wikipedia.org/wiki/Paper_cutter
+* [6].https://en.wikipedia.org/wiki/Paper_cutter
 
