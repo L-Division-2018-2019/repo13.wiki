@@ -22,8 +22,8 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 
 
-2)standard PC-P430 desktop paper cutter:[4].
-    this device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time and it is able to cut papers .this device has a keylock to prevent unauthorized use.The cutter is equipped with front and rear safety covers. The front cover includes a safety switch to prevent unsafe operation. this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.
+2)standard PC-P430 desktop paper cutter:
+    This device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time .The cutter is equipped with front and rear safety covers. The front cover includes a safety switch to prevent unsafe operation. this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.the power key is used to prevent the user access.the backgauge position can be adjusted using this rotary handle.this device works on backgauge work mechanism in which sheets longer than 12.5 inches can be cut.cut cycles are indicated on a digital counter to have control over the cutting knife.double lead screw system ensures accurate cutting of the paper.an automatic clamping press stimulates the working of the blade.[4]
 
 
 
@@ -86,7 +86,8 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
 * [2].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
 
-* [3].H.V.Sunil (2017)  automatic paper cutting machine using geneva mechanism.Retrieved from  http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
+* [3].H.V.Sunil (2017)  automatic paper cutting machine using geneva mechanism.Retrieved from  
+      http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 * [4].https://spiralbinding.com/p/101563/Electric-Paper-Cutters/Standard-PC-P430-Desktop-Paper-Cutter
 * [5].https://www.slideshare.net/KapilGaba2/geneva-mechanism-ppt
 
