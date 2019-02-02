@@ -9,8 +9,13 @@
 
 # functions:
 * it should cut the paper in accurate and equal dimensions.
-* 
+* should be able to 
 
 
-objectives:
-* 
+
+# objectives:
+* to reduce man power
+* to reduce production cost and time.
+* to reduce fatigue of workers.
+* to reduce work load and to save time.
+
