@@ -4,7 +4,6 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 # Earlier paper cutting machines:
 
-https://user-images.githubusercontent.com/46916791/52161025-16005e80-26e5-11e9-8f59-d72aba74336c.jpg
              
        
 # Advantages of geneva mechanism:
@@ -19,7 +18,9 @@ https://user-images.githubusercontent.com/46916791/52161025-16005e80-26e5-11e9-8
 # existing solution to the problem:
 
 1)craft scissors.[2]
+
 2)guiillitone paper cutter.[2]
+
 3)rotary cutter.[2]
 
 # working principle of paper cutting machine using geneva mechanism:
