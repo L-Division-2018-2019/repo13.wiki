@@ -2,11 +2,11 @@
 ##  Introduction:
 Nowadays we require much of our things to be done with ease and more rapidly.With the advancement in science and technology we live in more sophisticated and comfortable environment.one of the advancement of technological field is the paper cutting machine.paper cutters similar to those of today's were patented in 1844 and 1852 by Gulillaume Massiquot.they have been around since the late 1830's, when in 1837 Thirault built a model with a fixed blade to a flat surface.Since the middle of 19th century,considerable improvements have been made by Fomm and Krause of Germany,Furnival in England,and oswego and seybold in the united states.paper cutting machine using geneva mechanism is one of the advancements in which paper can be cut with more precise and sophisticated way,thus making it a more popular and convenient device of today's era.[
 
-# Earlier paper cutting machines:
+##  Earlier paper cutting machines:
 
        
 
-# Advantages of geneva mechanism:
+## Advantages of geneva mechanism:
 
 * Geneva mechanism may be the simplest and least expensive of all mechanism.[1]
 * They come in  a wide variety of sizes,ranging from those used in instruments,to those used in machine tools.[1]
@@ -15,7 +15,7 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 * they are small and portable machine.[5].
 
 
-# existing solution to the problem:
+## existing solution to the problem:
 
 1)semi-automatic paper cutting machine:
       It is high speed paper cutting machine having a knife with preferrable change in the positions.knife can be adjusted at the desired accuracy by the means of eccentric levers.A high speed and fine adjustment is provided to the back gauge for accurate and parallel cutting.A multi disc clutch is of most revolutionary design,transmits positive sleepless drive with minimum maintenance.A belt guard is provided to avoid any accident during operation of the machine.A steel measuring tape can be read through magnifying glass,glass free illumination is provided for cutting line. 
@@ -28,7 +28,7 @@ components involved:
 
 
 
-# working principle of paper cutting machine using geneva mechanism:
+## working principle of paper cutting machine using geneva mechanism:
 
 ## working of individual components:
 
@@ -55,7 +55,7 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
  
 
-# Working of paper cutting machine:
+## Working of paper cutting machine:
 
 The machine uses 12V motor in order to drive the entire system.shaft is used and is in turn connected to the motor.this shaft has a connected rod which is connected to a scissor in order to cut the paper.The motor shaft is connected to a sprocket which is in turn connected by a chain to another sprocket.this sprocket is connected to geneva mechanism wheel.
 this wheel is used to drive the roller which rolls the paper towards the scissor.the z-shaped rod is connected to the scissor to cut the paper at equal intervals and of proper length.system uses a supporting frame that maintains proper co-ordination between the roller and the scissor.[1]
@@ -64,7 +64,7 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
                                             
 
-Table 1.1:
+## Table 1.1:
 
 |sl.no|    components             |   working principle             |     links|
 |1)   |   geneva wheel            |  used to drive the paper roller |          |
@@ -82,7 +82,7 @@ Table 1.1:
 
 
 
-References:
+## References:
 * [1].https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 
 * [2].https://www.thesprucecrafts.com/craft-cutting-tools-1103996
