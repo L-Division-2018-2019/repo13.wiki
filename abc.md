@@ -9,7 +9,8 @@
 
 # functions:
 * it should cut the paper in accurate and equal dimensions.
-* should be able to 
+* should be able to able to cut the paper with more ease and in efficient way.
+* 
 
 
 
