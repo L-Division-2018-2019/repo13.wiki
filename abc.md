@@ -10,16 +10,14 @@
                easily.And this machine shall be further useful in sectors such as schools,offices etc.</td>
           <td>Identify client's objective</td>
      </tr>
-
      <tr>
-          <td>*where should the machine going to be used?(schools,offices etc.)</td>
+          <td>*where should the machine going to be used?</td>
           <td>The machine should serve as a tool for schools and offices.</td>
           <td>Identify client's objective</td>
      </tr>
-          
      <tr>
          <td>* Which type of power supply should the machine be fed with?</td>
-         <td>The machine should be fed with AC supply(220V,50Hz)</td>
+         <td>The machine should be fed with AC supply</td>
          <td>Identify constraints</td>
      </tr>
      <tr>
@@ -42,7 +40,6 @@
          <td>it should cut 5 sheets at a time</td>
          <td>identify constraints</td>
      </tr>
-      
      <tr>
          <td>* What additional features should this machine possess</td>
          <td>The machine should be portable and should look good.it should be shockproof.</td>
