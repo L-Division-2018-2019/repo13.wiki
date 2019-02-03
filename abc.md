@@ -63,6 +63,45 @@ Following is the information obtained through basic research and customer intera
     <tr>
         <td>* Machine should be affordable.(less cost,less maintainance)</td>
         <td>Machine should be constructed by making use of best and cheap available metals such as Aluminium etc.</td>
+ </table>
+    
+# 1.1:List of design objectives:
+  * Machine should be portable.
+  * it must be affordable.
+  * it should reduce work load and save time.
+   
+# 1.2:pairwise comparison chart:
+<table>
+      <tr>
+          <th>objectives</th>
+          <th>portable</th>
+          <th>affordable</th>
+          <th>reduce work load</th>
+          <th>score</th>
+      </tr>
+
+      <tr>
+           <td>reduce work load</td>
+           <td>------</td>
+           <td>1</td>
+           <td>1</td>
+           <td>2</td>
+      </tr>
+      <tr>
+           <td>portable</td>
+           <td>1</td>
+           <td>----</td>
+           <td>0</td>
+           <td>1</td>
+      </tr>
+
+
+           
+           
+  
+
+
+     
        
 
           
