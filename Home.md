@@ -63,7 +63,7 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
 * screws.-they are used to connect all the components in proper orientation.[3]
 
- 
+ ![](https://user-images.githubusercontent.com/46966547/52175387-0b1efa00-27c9-11e9-87a5-1638b308d396.PNG)
 
 ## Working of paper cutting machine:
 
@@ -109,3 +109,4 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 * [12].https://www.indiamart.com/proddetail/paper-cutting-machine-blade
 * [13].https://www.dreamstime.com/macro-detail-dirty-chain
 * [14].https://www.indiamart.com/proddetail/metal-cylindrical-shaft
+* [15].https://www.newport.com/p/M-screw-10
