@@ -4,10 +4,45 @@
           <th>This question helps the designer to</th>
      </tr>
      <tr> 
-         <td>Which type of power supply should the machine be fed with?<td>
-         <td>---------------------------------------------------------<td>
-         <td>----------------------------------------------------------<td>
-         <td>Identify client's objective?<td>
+         <td>* Which type of power supply should the machine be fed with?</td>
+         <td>Identify client's objective</td>
+     </tr>
+     <tr>
+         <td>* Which type of power supply should the machine be fed with?</td>
+         <td>Identify constraints</td>
+     </tr>
+     <tr>
+         <td>* Which type of materials shall be used to construct the machine?</td>
+         <td>Identify constraints</td>
+     </tr>
+     <tr>
+         <td>* What should be the dimensions of the machine?</td>
+         <td>Identify constraints</td>  
+     </tr>
+     <tr>
+         <td>* What additional features should this machine possess</td>
+         <td>Establish Functions</td>
+     </tr>   
+
+
+
+
+
+
+
+
+Following is the information obtained through basic research and customer interaction:
+<table>
+<tr>
+    <th>observation from the Lit.survey</th>
+    <th>Requirements</th>
+          
+     
+          
+     
+    
+          
+   
 
 
 
