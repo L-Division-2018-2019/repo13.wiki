@@ -1,29 +1,55 @@
 <table>
      <tr>
           <th>Questions such as</th>
+          <th>Answers</th>
           <th>This question helps the designer to</th>
      </tr>
      <tr> 
-         <td>* Which type of power supply should the machine be fed with?</td>
+          <td>for what purpose shall the machine useful?
+          <td>The purpose of building this machine is that it is useful for cutting the paper sheets effectively and 
+               easily.And this machine shall be further useful in sectors such as schools,offices etc.</td>
          <td>Identify client's objective</td>
      </tr>
+
+     <tr>
+          <td>*where should the machine going to be used?(schools,offices etc.)</td>
+          <td>The machine should serve as a tool for schools and offices.</td>
+     </tr>
+          
+          
+          <td>
      <tr>
          <td>* Which type of power supply should the machine be fed with?</td>
+         <td>The machine should be fed with AC supply(220V,50Hz)</td>
          <td>Identify constraints</td>
      </tr>
      <tr>
          <td>* Which type of materials shall be used to construct the machine?</td>
+         <td>It should be made up of best and cheap metals such as Aluminium.</td>
          <td>Identify constraints</td>
      </tr>
      <tr>
          <td>* What should be the dimensions of the machine?</td>
+         <td>The dimensions of the machine should be 35*25*20 centimetres</td>
          <td>Identify constraints</td>  
      </tr>
+     <tr> 
+         <td>* what should be the weight of the machine?</td>
+         <td>.The weight of the machine should not exceed more than 15 kgs.</td> 
+         <td>Identify constraints</td>
+     </tr>
+     <tr>
+         <td>* How many sheets of paper should the machine cut at a time?</td>
+         <td>it should cut 5 sheets at a time</td>
+         <td>identify constraints</td>
+     </tr>
+      
      <tr>
          <td>* What additional features should this machine possess</td>
+         <td>The machine should be portable and should look good.it should be shockproof.</td>
          <td>Establish Functions</td>
      </tr>  
-    </table>
+ </table>
 
 Following is the information obtained through basic research and customer interaction:
 <table>
