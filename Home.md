@@ -24,6 +24,8 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 *  standard PC-P430 desktop paper cutter:
     This device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper at a time .The cutter is equipped with front and rear safety covers. The front cover includes a safety switch to prevent unsafe operation. this device comprises of dual buttons.these dual buttons should be pressed at the same instant of time in order to make the machine to function in desired way.the power key is used to prevent the user access.the backgauge position can be adjusted using this rotary handle.this device works on backgauge work mechanism in which sheets longer than 12.5 inches can be cut.cut cycles are indicated on a digital counter to have control over the cutting knife.double lead screw system ensures accurate cutting of the paper.an automatic clamping press stimulates the working of the blade.[4]
 
+![](https://user-images.githubusercontent.com/46966547/52175009-00616680-27c3-11e9-8316-90dc26d2e6a1.PNG)
+
 ## working principle of paper cutting machine using geneva mechanism:
 
 ## working of individual components:
