@@ -55,6 +55,8 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
 * chain-it is used for constant rotatory motion of sprockets.[3]
 
+![](https://user-images.githubusercontent.com/46966547/52175306-bcbd2b80-27c7-11e9-8aeb-ae4f563d7003.PNG)
+
 * shafts-they are used to connect the rollers and other components in proper orientation.[3]
 
 * screws.-they are used to connect all the components in proper orientation.[3]
@@ -103,3 +105,4 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
 * [11].https.//www.prizmagraphics.co.uk/hp-designjet-22600-printer-paper-roll-matt-coated-poster-paper-165gsm-a1-24-inch-610mm-x-30m
 * [12].https://www.indiamart.com/proddetail/paper-cutting-machine-blade
+* [13].https://www.dreamstime.com/macro-detail-dirty-chain
