@@ -4,7 +4,7 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 ##  Earlier paper cutting machines:
 
-![](https://user-images.githubusercontent.com/46966547/52173768-76100700-27b0-11e9-8ce4-d2cebb6bdfb5.PNG)       
+     
 
 ## Advantages of geneva mechanism:
 
