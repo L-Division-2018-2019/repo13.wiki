@@ -88,10 +88,10 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
 * [6].https://en.wikipedia.org/wiki/Paper_cutter
 
-*[7].https://www.indiamart.com/proddetail/semi-automatic-paper-cutting-machine
+* [7].https://www.indiamart.com/proddetail/semi-automatic-paper-cutting-machine
 
-*[8].https://www.robomart.com/35000-rpm-non-geared-motor-12v-dc
+* [8].https://www.robomart.com/35000-rpm-non-geared-motor-12v-dc
 
-*[9].https://www.motosport.com/sunstar-front-sprocket
+* [9].https://www.motosport.com/sunstar-front-sprocket
 
 
