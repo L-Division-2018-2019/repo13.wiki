@@ -101,7 +101,44 @@ Following is the information obtained through basic research and customer intera
            <td>0</td>
        </tr>
 </table>
+
+
+
+
+
+list of objectives in the decreasing value of importance is:
+* reduce work load
+* portable
+* affordable
+
            
+# Problem definition version 1.1:
+ "Design a machine which reduces work load,portable and also it should be affordable."
+
+
+# list of constraints:
+* The machine is capable of cutting 5 sheets at a time.
+* the weight of the machine should not exceed 15kgs.
+* Cost of the machine should not exceed Rs.5499/-
+
+
+
+
+# Problem definition version 1.2:
+"Design a machine which reduces work load,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
+
+
+
+
+# List of Functions:
+* The machine should cut the paper accurately and at equal intervals of time.
+* The machine should be rugged in nature.
+
+
+ 
+
+
+
            
   
 
