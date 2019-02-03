@@ -20,3 +20,5 @@
 * to reduce fatigue of workers.
 * to reduce work load and to save time.
 
+       |questions such as|this question helps the designer to|
+       |1)               |identifies clients's objectives    |
