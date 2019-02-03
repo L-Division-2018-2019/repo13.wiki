@@ -1,4 +1,35 @@
-# constraints:
+<table>
+     <tr>
+          <th>Questions such as</th>
+          <th>This question helps the designer to</th>
+     </tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 * the device should be fed with only ac supply(220v,50hz).
 * the machine should not occupy area of more than 5 square feet
 * the device should be shockproof.
