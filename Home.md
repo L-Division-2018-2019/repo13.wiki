@@ -87,7 +87,7 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 <tr>
      <td>1)</td>
      <td>12 V motor</td>
-     <td>it helps to drive the whole system.it's operation is based on simple electromagnetism principles.</td>
+     <td>it helps to drive the whole system.it's operation is based on simple electromagnetism principles</td>
      <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
 <tr>
@@ -96,6 +96,7 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
     <td>they are used to drive the rollers</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
+
 <tr>
     <td>3)</td>
     <td>Geneva wheel</td>
@@ -103,40 +104,42 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 <tr>
     <td>4)</td>
-    <t>rollers</td>
+    <td>rollers</td>
     <td>rollers are used to process the paper that has to be cut in proper order</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
 <tr>
     <td>5)</td>
-    <t>supporting frame</td>
+    <td>supporting frame</td>
     <td>it is the metal base which holds the system in proper orientation</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </td>
 <tr>
     <td>6)</td>
-    <t>chain</td>
+    <td>chain</td>
     <td>it is used for constant rotatory motion of sprockets</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
 <tr>
     <td>7)</td>
-    <t>scissors or cutting blade</td>
+    <td>scissors or cutting blade</td>
     <td>these are used to cut the paper in precise order.</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
 <tr>
     <td>8)</td>
-    <t>screws.</td>
+    <td>screws.</td>
     <td>they are used to connect all the components in proper orientation.</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
 <tr>
     <td>9)</td>
-    <t>shafts.</td>
+    <td>shafts</td>
     <td>they are used to connect the rollers and other components in proper orientation</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
+
+</table>
     
     
      
