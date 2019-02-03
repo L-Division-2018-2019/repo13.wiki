@@ -96,4 +96,4 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
 * [9].https://www.motosport.com/sunstar-front-sprocket
 
-
+* [10].https://www.indiamart.com/proddetail/geneva-wheel
