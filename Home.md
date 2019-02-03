@@ -70,7 +70,7 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 The machine uses 12V motor in order to drive the entire system.shaft is used and is in turn connected to the motor.this shaft has a connected rod which is connected to a scissor in order to cut the paper.The motor shaft is connected to a sprocket which is in turn connected by a chain to another sprocket.this sprocket is connected to geneva mechanism wheel.
 this wheel is used to drive the roller which rolls the paper towards the scissor.the z-shaped rod is connected to the scissor to cut the paper at equal intervals and of proper length.system uses a supporting frame that maintains proper co-ordination between the roller and the scissor.[1]
                                         
-    ![](https://user-images.githubusercontent.com/46966547/52175448-20e0ef00-27ca-11e9-92d1-c8be46d8b258.PNG)                                  
+                                 
 
                                             
 
