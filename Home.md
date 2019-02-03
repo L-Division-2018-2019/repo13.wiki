@@ -71,7 +71,7 @@ The machine uses 12V motor in order to drive the entire system.shaft is used and
 this wheel is used to drive the roller which rolls the paper towards the scissor.the z-shaped rod is connected to the scissor to cut the paper at equal intervals and of proper length.system uses a supporting frame that maintains proper co-ordination between the roller and the scissor.[1]
                                         
                                  
-
+![](https://user-images.githubusercontent.com/46966547/52175474-8a60fd80-27ca-11e9-9194-3bc7eded173b.PNG)
                                             
 
 ## Table 1.1:
