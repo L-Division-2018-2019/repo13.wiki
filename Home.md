@@ -51,6 +51,8 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
 * scissors or cutting blade-these are used to cut the paper in precise order.[3]
 
+![](https://user-images.githubusercontent.com/46966547/52175262-05c0b000-27c7-11e9-8683-20449a42190e.PNG)
+
 * chain-it is used for constant rotatory motion of sprockets.[3]
 
 * shafts-they are used to connect the rollers and other components in proper orientation.[3]
@@ -100,3 +102,4 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 * [10].https://www.indiamart.com/proddetail/geneva-wheel
 
 * [11].https.//www.prizmagraphics.co.uk/hp-designjet-22600-printer-paper-roll-matt-coated-poster-paper-165gsm-a1-24-inch-610mm-x-30m
+* [12].https://www.indiamart.com/proddetail/paper-cutting-machine-blade
