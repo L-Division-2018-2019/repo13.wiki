@@ -38,6 +38,7 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
 * sprockets-they are used for the power transmission between two shafts and  through the roller chain.and in fact they are used to drive the rollers.[3]
 
+![](https://user-images.githubusercontent.com/46966547/52173937-136c3a80-27b3-11e9-8368-e43fdb5217b7.PNG)
 
 * geneva wheel-it is a four slot driven wheel.the wheel rotates in steps of 90 degees.thus the wheel pauses and completes one revolution at 4 different angular positions.it also helps in processing the paper through the help of a roller.[3]
 
