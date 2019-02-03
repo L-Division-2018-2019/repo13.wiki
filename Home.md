@@ -41,6 +41,7 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
 * geneva wheel-it is a four slot driven wheel.the wheel rotates in steps of 90 degees.thus the wheel pauses and completes one revolution at 4 different angular positions.it also helps in processing the paper through the help of a roller.[3]
 
+![](https://user-images.githubusercontent.com/46966547/52175139-33a4f500-27c5-11e9-8e66-9c44678d69dd.PNG)
 
 * rollers-rollers are used to process the paper that has to be cut in proper order.these are driven by geneva wheel.[3]
 
@@ -97,3 +98,5 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 * [9].https://www.motosport.com/sunstar-front-sprocket
 
 * [10].https://www.indiamart.com/proddetail/geneva-wheel
+
+* [11].https.//www.prizmagraphics.co.uk/hp-designjet-22600-printer-paper-roll-matt-coated-poster-paper-165gsm-a1-24inch-610mm-x-30m
