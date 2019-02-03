@@ -3,14 +3,14 @@
 * the machine should not occupy area of more than 5 square feet.
 * it should be operated by only one person at a time.
 * the device should be shockproof.
-* it should be able to cut 200 sheets of paper at a time.
-* it should be able to cut the paper possesing width of less than 15 inch.
+* the machine should be able to cut 3 sheets of paper at a time.
 * the cost of the device should not exceed Rs.5700.
 
 # functions:
 * it should cut the paper in accurate and equal dimensions.
 * should be able to able to cut the paper with more ease and in efficient way.
-* 
+* it should be able to reduce cost and production time.
+
 
 
 
