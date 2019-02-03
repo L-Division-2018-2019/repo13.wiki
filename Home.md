@@ -67,11 +67,6 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
 ## Table 1.1:
 
-|sl.no|    components             |   working principle             |     links|
-|1)   |   geneva wheel            |  used to drive the paper roller |          |
-|2)   |  scissors or cutting blade|                                 |          |
-|3)   |                           |                                 |          |
-|4)   |                           |                                 |          |
                                                                        
  
 
