@@ -76,6 +76,16 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
                                             
 
 ## Table 1.1:
+ <table>
+   <tr>
+       <th>sl.no</th>
+       <th>Components or parts used</th>
+       <th>Mechanism/working identified</th>
+       <th>Principle Links</th>
+  </tr>
+       
+
+
 
                                                                        
  
