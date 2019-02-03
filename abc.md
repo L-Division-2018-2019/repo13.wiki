@@ -79,7 +79,6 @@ Following is the information obtained through basic research and customer intera
           <th>reduce work load</th>
           <th>score</th>
       </tr>
-
       <tr>
            <td>reduce work load</td>
            <td>------</td>
@@ -94,8 +93,14 @@ Following is the information obtained through basic research and customer intera
            <td>0</td>
            <td>1</td>
       </tr>
-
-
+      <tr>
+           <td>affordable</td>
+           <td>0</td>
+           <td>0</td>
+           <td>------</td>
+           <td>0</td>
+       </tr>
+</table>
            
            
   
