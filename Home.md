@@ -46,6 +46,8 @@ it is connected to the sprockets via shaft which helps in rotatory motion of the
 
 * rollers-rollers are used to process the paper that has to be cut in proper order.these are driven by geneva wheel.[3]
 
+![](https://user-images.githubusercontent.com/46966547/52174170-3a783b80-27b6-11e9-86f8-d5eb90f336c8.PNG)
+
 * supporting frame-the supporting frame is the metal base which holds the system in proper orientation.[3]
 
 * scissors or cutting blade-these are used to cut the paper in precise order.[3]
