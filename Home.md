@@ -99,4 +99,4 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 
 * [10].https://www.indiamart.com/proddetail/geneva-wheel
 
-* [11].https.//www.prizmagraphics.co.uk/hp-designjet-22600-printer-paper-roll-matt-coated-poster-paper-165gsm-a1-24inch-610mm-x-30m
+* [11].https.//www.prizmagraphics.co.uk/hp-designjet-22600-printer-paper-roll-matt-coated-poster-paper-165gsm-a1-24-inch-610mm-x-30m
