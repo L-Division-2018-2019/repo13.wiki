@@ -34,7 +34,7 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 * 12V motor(power supply)-it helps to drive the whole system.it's operation is based on simple electromagnetism principles.
 it is connected to the sprockets via shaft which helps in rotatory motion of the sprockets.[3]
 
-
+![](https://user-images.githubusercontent.com/46966547/52174108-21bb5600-27b5-11e9-843f-a7f29a43777f.PNG)
 
 * sprockets-they are used for the power transmission between two shafts and  through the roller chain.and in fact they are used to drive the rollers.[3]
 
