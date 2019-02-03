@@ -9,27 +9,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 * the device should be fed with only ac supply(220v,50hz).
 * the machine should not occupy area of more than 5 square feet
 * the device should be shockproof.
@@ -51,5 +30,4 @@
 * to reduce fatigue of workers.
 * to reduce work load and to save time.
 
-       |questions such as|this question helps the designer to|
-       |1)               |identifies clients's objectives    |
+       
