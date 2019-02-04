@@ -17,8 +17,7 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 ## existing solution to the problem:
 
-*  semi-automatic paper cutting machine:
-      It is high speed paper cutting machine having a knife with preferrable change in the positions.knife can be adjusted at the desired accuracy by the means of eccentric levers.A high speed and fine adjustment is provided to the back gauge for accurate and parallel cutting.A multi disc clutch is one of most revolutionary design,transmits positive sleepless drive with minimum maintenance.A belt guard is provided to avoid any accident during operation of the machine.A steel measuring tape can be read through magnifying glass.glass free illumination is provided for cutting line precisely.
+
 
 ![](https://user-images.githubusercontent.com/46966547/52174994-ad87af00-27c2-11e9-8ad8-26464a1836f7.PNG)
 
