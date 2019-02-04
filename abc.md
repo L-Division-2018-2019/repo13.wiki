@@ -68,7 +68,7 @@ Following is the information obtained through basic research and customer intera
 # 1.1:List of design objectives:
   * Machine should be portable.
   * it must be affordable.
-  * it should reduce work load and save time.
+  * it should reduce man power and save time.
    
 # 1.2:pairwise comparison chart:
 <table>
