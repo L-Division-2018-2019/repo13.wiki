@@ -19,39 +19,12 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 
 
-![](https://user-images.githubusercontent.com/46966547/52174994-ad87af00-27c2-11e9-8ad8-26464a1836f7.PNG)
-
-*  standard PC-P430 desktop paper cutter:
-    This device is a standout in the paper cutter market due to its notable features.it can cut upto 250 sheets of paper 
-    at a time .First, insert your key into the front of the machine and twist it to the right to turn it on. This key 
-    lockout feature means that only authorized users can access the machine, protecting staff that has not been properly 
-    trained.
-
-    use the crank on the right hand side of the machine to adjust the back gauge forward or backward. On the rear table 
-    you will see a measurement scale that shows you the exact measurements. On the front, you will see an optical cutting 
-    line that shows where on your stack the blade will make contact. 
-
-    Close the front safety shield and press the dual-hand activation buttons on the front.
-
-    The spring-activated clamp will hold your paper in place, while the swing-motion blade will slice through the stack 
-    smoothly.
-
-    Once complete, lift the front safety shield, remove your front stack, and then press the push bar on the back to slide 
-    your second stack forward so you can easily grab it from the front.
-
-    In addition to stacks of paper, one can use this compact cutting machine to trim the edges of perfect bound soft cover 
-    books. 
-    As a safety precaution, when the front shield is lifted, blade activation is completely disabled.
-
-   Changing a dull blade is simple. Just use the included blade removal tool and blade sheath to safely remove the knife, 
-   and replace it with a new one. It is recommended that you always have at least 1 replacement blade on hand, so there 
-   are never any job delays.
-
-   With this Horizon paper cutter, one can cut through sheets up to 17” wide, and nearly 1” thick. It is the perfect table 
-   top cutter for schools, universities, and lower volume desktop publishers or copy shops.[4]
 
 
-![](https://user-images.githubusercontent.com/46966547/52175009-00616680-27c3-11e9-8316-90dc26d2e6a1.PNG)
+
+
+
+
 
 ## working principle of paper cutting machine using geneva mechanism:
 
