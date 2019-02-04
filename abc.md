@@ -83,7 +83,7 @@ Following is the information obtained through basic research and customer intera
            <td>reduce work load</td>
            <td>1</td>
            <td>1</td>
-           <td>0</td>
+           <td>----</td>
            <td>2</td>
       </tr>
       <tr>
@@ -96,8 +96,8 @@ Following is the information obtained through basic research and customer intera
       <tr>
            <td>affordable</td>
            <td>0</td>
+           <td>----</td>
            <td>0</td>
-           <td>------</td>
            <td>0</td>
        </tr>
 </table>
