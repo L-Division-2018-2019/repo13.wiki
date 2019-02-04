@@ -125,7 +125,7 @@ list of objectives in the decreasing value of importance is:
 
 
 # Problem definition version 1.2:
-"Design a machine which reduces man power,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
+"Design a machine which reduces man power,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 7 kgs and the cost of machine should not exceed Rs.5499/-"
 
 
 
@@ -136,7 +136,7 @@ list of objectives in the decreasing value of importance is:
 
 
 # Problem definition version 1.3:
-"Design a machine which reduces man power,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
+"Design a machine which reduces man power,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 7 kgs and the cost of machine should not exceed Rs.5499/-"
 The machine should be able to cut the paper accurately and efficiently.
 
 
