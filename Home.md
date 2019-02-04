@@ -93,7 +93,7 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 <tr>
     <td>2)</td>
     <td>sprockets</td>
-    <td>they are used to drive the rollers</td>
+    <td>they are used to drive the geneva wheel</td>
     <td>http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf</td>
 </tr>
 
