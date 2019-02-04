@@ -81,15 +81,15 @@ Following is the information obtained through basic research and customer intera
       </tr>
       <tr>
            <td>reduce work load</td>
-           <td>------</td>
            <td>1</td>
            <td>1</td>
+           <td>0</td>
            <td>2</td>
       </tr>
       <tr>
            <td>portable</td>
+           <td>-----</td>
            <td>1</td>
-           <td>----</td>
            <td>0</td>
            <td>1</td>
       </tr>
