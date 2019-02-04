@@ -15,8 +15,8 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 * they are small and portable machine.[5].
 
 
-# Exiting solution to the problems:
-## Arduino based paper cutting machine
+## Exiting solution to the problems:
+arduino based paper cutting machine
 This type of system works by pulling paper inserted into the machine's body at a given intervals using stepper motor and rollers.An arduino mega controls the devices, along with a pair of stepper drivers via a custom designed pcb shield.a second stepper moves a razor blade over the paper for cutting
 
 
