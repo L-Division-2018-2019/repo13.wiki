@@ -135,6 +135,14 @@ list of objectives in the decreasing value of importance is:
 * The machine should be rugged in nature.
 
 
+# Problem definition version 1.3:
+"Design a machine which reduces work load,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
+The machine should be able to cut the paper accurately and should be rugged in nature.
+
+
+
+
+
  
 
 
