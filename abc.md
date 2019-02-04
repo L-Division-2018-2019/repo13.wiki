@@ -54,7 +54,7 @@ Following is the information obtained through basic research and customer intera
     <th>Requirements</th>
     <tr>
         <td>* Machine should be portable</td>
-        <td>The weight of the machine should not exceed 7 kgs</td>
+        <td>The weight of the machine should not exceed 15 kgs</td>
     </tr>
     <tr>
        <td>* Machine should be able to reduce man power</td>
@@ -76,11 +76,11 @@ Following is the information obtained through basic research and customer intera
           <th>objectives</th>
           <th>portable</th>
           <th>affordable</th>
-          <th>reduce work load</th>
+          <th>reduce man power</th>
           <th>score</th>
       </tr>
       <tr>
-           <td>reduce work load</td>
+           <td>reduce man power</td>
            <td>1</td>
            <td>1</td>
            <td>----</td>
@@ -107,13 +107,13 @@ Following is the information obtained through basic research and customer intera
 
 
 list of objectives in the decreasing value of importance is:
-* reduce work load
+* reduce man power
 * portable
 * affordable
 
            
 # Problem definition version 1.1:
- "Design a machine which reduces work load,portable and also it should be affordable."
+ "Design a machine which reduces man power,portable and also it should be affordable."
 
 
 # list of constraints:
@@ -125,19 +125,19 @@ list of objectives in the decreasing value of importance is:
 
 
 # Problem definition version 1.2:
-"Design a machine which reduces work load,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
+"Design a machine which reduces man power,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
 
 
 
 
 # List of Functions:
 * The machine should cut the paper accurately and at equal intervals of time.
-* The machine should be rugged in nature.
+
 
 
 # Problem definition version 1.3:
-"Design a machine which reduces work load,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
-The machine should be able to cut the paper accurately and should be rugged in nature.
+"Design a machine which reduces man power,portable and also it should be affordable.it should be able to cut 5 sheets of paper at a time.the weight of the machine should not exceed 15 kgs and the cost of machine should not exceed Rs.5499/-"
+The machine should be able to cut the paper accurately and efficiently.
 
 
 
