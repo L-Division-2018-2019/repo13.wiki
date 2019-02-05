@@ -20,8 +20,8 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 * they are small and portable machine.[5].
 
 
-## Exiting solution to the problems:
-There are many existing solutions on the same idea and there are many companies working on it and engineered having machine for the same problem.
+## Existing solution to the problems:
+There are many existing solutions on the same idea and there are many companies working on it and engineered machine for the same problem.
 The machine are as follow:
 ### Arduino based paper cutting machine:
 ![](https://user-images.githubusercontent.com/46966547/52222863-93d18f00-28ca-11e9-999a-3812a443180d.PNG)
