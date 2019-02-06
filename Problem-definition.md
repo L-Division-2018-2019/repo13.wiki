@@ -3,7 +3,7 @@
 
 ### 2.Designers:Abhishek Basavaraj,Anusha patil, Aishwarya S R,Akashy kelagade
 
-### 3.Clinte:KLE Tech
+### 3.Clint:KLE Tech
 
 <table>
      <tr>
