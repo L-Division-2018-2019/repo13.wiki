@@ -80,7 +80,7 @@ Following is the information obtained through basic research and customer intera
       </tr>
       <tr>
            <td>portable</td>
-           <td>0</td>
+           <td>---</td>
            <td>1</td>
            <td>1</td>
            <td>2</td>
@@ -88,15 +88,15 @@ Following is the information obtained through basic research and customer intera
       <tr>
            <td>affordable</td>
            <td>0</td>
+           <td>---</td>
            <td>1</td>
-           <td>0</td>
            <td>0</td>
        </tr>
        <tr>
            <td>user-friendly</td>
            <td>0</td>
-           <td>----</td>
            <td>0</td>
+           <td>--</td>
            <td>0</td>
       </tr>
 </table>
@@ -123,7 +123,7 @@ list of objectives in the decreasing value of importance is:
 
 
 # Problem definition version 1.2:
-Design a machine which is portable,affordable and user-friendly.In addition to that it should be able to cut 1 sheets of paper at a time .The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-"
+"Design a machine which is portable,affordable and user-friendly.In addition to that it should be able to cut 1 sheets of paper at a time .The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-"
 
 
 
@@ -134,13 +134,14 @@ List of Functions:
 * The machine should alert(display message) the user if the inserted paper exceeds the           
   capacity  of the machine.
 * The machine should ask the user about the length and number of pieces of paper that has to be cut.
+* The machine should display message once the process is done.
    
 
  
 
 
 # Problem definition version 1.3:
-"Design a machine which is portable,affordable and user-friendly.It should be able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-"It should possess the ability  to sense the paper sheets as soon as inserted.Further it should display message to the user if the inserted paper exceeds the  capacity  of the machine and it  should ask the user regarding the length and number of pieces of paper that has to be cut.
+"Design a machine which is portable,affordable and user-friendly.It should be able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-.It should possess the ability  to sense the paper sheets as soon as inserted.Further it should display message to the user if the inserted paper exceeds the  capacity  of the machine and it should ask the user regarding the length and number of pieces of paper that has to be cut.Once the process is done it should display message to the user."
 
 
 
