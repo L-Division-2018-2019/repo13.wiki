@@ -128,7 +128,7 @@ list of objectives in the decreasing value of importance is:
 
 
 
-List of Functions:
+## List of Functions:
 * The machine should cut the paper at given interval of time.
 * The machine should be able to sense the paper sheets as soon as inserted.
 * The machine should alert(display message) the user if the inserted paper exceeds the           
