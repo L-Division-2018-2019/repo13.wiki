@@ -26,6 +26,8 @@ The machine are as following:
 ## Guillotine paper cutter
 There are a lot of paper cutting tools available ranging from scissors to electric stacks cutting.With the help of guillotine  paper cutting machine we can get document and projects a clean edge.It has all kinds of shapes,angles,and sizes and different measuring tools.It has a clamp that secures the paper in a stack,and a back gauge to control the position of the cut by positioning the stack.
 
+![](https://user-images.githubusercontent.com/46966547/52321654-d8107c80-29fb-11e9-9f9b-32e3ad885519.PNG)
+
 ## Arduino based paper cutting machine
 these type of systems works by pulling paper by inserting the paper into the machine's body at a given intervals with the help of stepper motor and rollers.an arduino mega consists of both physical programmable circuit board and piece of software,or IDE(integrated development environment) that controls the device along with a pair of stepper drivers.the machine asks the user to enter the number of sheets to be cut and also the length of the paper to be cut.After entering the above details the machine processes the paper through he means of roller followed by paper cutting blade.
 
