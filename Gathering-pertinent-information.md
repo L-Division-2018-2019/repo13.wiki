@@ -11,9 +11,9 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 
 * Geneva mechanism may be the simplest and least expensive of all mechanism.[1]
 * They come in  a wide variety of sizes,ranging from those used in instruments,to those used in machine tools.[1]
-* they help in equal length paper cutting.[1]
+* They help in equal length paper cutting.[1]
 * Fully automatic machine.[5]
-* they are small and portable machine.[5].
+* They are small and portable machine.[5].
 
 
 ## Existing solution to the problems:
@@ -25,7 +25,7 @@ There are a lot of paper cutting tools available ranging from scissors to electr
 ![](https://user-images.githubusercontent.com/46966547/52321654-d8107c80-29fb-11e9-9f9b-32e3ad885519.PNG)
 
 ## Arduino based paper cutting machine
-these type of systems works by pulling paper by inserting the paper into the machine's body at a given intervals with the help of stepper motor and rollers.an arduino mega consists of both physical programmable circuit board and piece of software,or IDE(integrated development environment) that controls the device along with a pair of stepper drivers.the machine asks the user to enter the number of sheets to be cut and also the length of the paper to be cut.After entering the above details the machine processes the paper through he means of roller followed by paper cutting blade.[2]
+These type of systems works by pulling paper by inserting the paper into the machine's body at a given intervals with the help of stepper motor and rollers.an arduino mega consists of both physical programmable circuit board and piece of software,or IDE(integrated development environment) that controls the device along with a pair of stepper drivers.the machine asks the user to enter the number of sheets to be cut and also the length of the paper to be cut.After entering the above details the machine processes the paper through he means of roller followed by paper cutting blade.[2]
 
 ![](https://user-images.githubusercontent.com/46966547/52321763-5bca6900-29fc-11e9-828c-a9c142476673.PNG)
 
