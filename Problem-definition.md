@@ -90,7 +90,7 @@ Following is the information obtained through basic research and customer intera
            <td>0</td>
            <td>---</td>
            <td>1</td>
-           <td>0</td>
+           <td>1</td>
        </tr>
        <tr>
            <td>user-friendly</td>
