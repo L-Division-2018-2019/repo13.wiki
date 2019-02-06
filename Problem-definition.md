@@ -1,3 +1,10 @@
+## Case Study
+### 1.Need Statement:"Paper cutting machine"
+
+### 2.Designers:Abhishek Basavaraj,Anusha patil, Aishwarya S R,Akashy kelagade
+
+### 3.Clinte:KLE Tech
+
 <table>
      <tr>
           <th>Questions such as</th>
