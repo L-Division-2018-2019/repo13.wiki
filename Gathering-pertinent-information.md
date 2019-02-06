@@ -185,3 +185,4 @@ this wheel is used to drive the roller which rolls the paper towards the scissor
 * [13].https://www.dreamstime.com/macro-detail-dirty-chain
 * [14].https://www.indiamart.com/proddetail/metal-cylindrical-shaft
 * [15].https://www.newport.com/p/M-screw-10
+* [16].https://www.mybinding.com
