@@ -15,14 +15,17 @@ Nowadays we require much of our things to be done with ease and more rapidly.Wit
 * Fully automatic machine.[5]
 * They are small and portable machine.[5].
 
-
 ## Existing solution to the problems:
 There are many existing solutions on the same idea and there are many companies working on it and engineered machine for the same problem.
 The machine are as following:
-## Guillotine paper cutter
-There are a lot of paper cutting tools available ranging from scissors to electric stacks cutting.With the help of guillotine  paper cutting machine we can get document and projects a clean edge.It has all kinds of shapes,angles,and sizes and different measuring tools.It has a clamp that secures the paper in a stack,and a back gauge to control the position of the cut by positioning the stack.[16]
+## Arduino laser cutting machine
+A laser paper cutting  machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment.
+it features a small,high-powered beam of light that cuts the paper by heating it.A laser is able to cut materials such as paper because it melt ,burn or vaporize materials away.effectively and safely burning tiny amounts of paper,card stock,and cardboard away allows professional printers to make tighter and smaller cuts than machine cutting.also it not allow the paper to become burn or scorch marks.
 
-![](https://user-images.githubusercontent.com/46966547/52321654-d8107c80-29fb-11e9-9f9b-32e3ad885519.PNG)
+
+
+
+
 
 ## Arduino based paper cutting machine
 These type of systems works by pulling paper by inserting the paper into the machine's body at a given intervals with the help of stepper motor and rollers.an arduino mega consists of both physical programmable circuit board and piece of software,or IDE(integrated development environment) that controls the device along with a pair of stepper drivers.the machine asks the user to enter the number of sheets to be cut and also the length of the paper to be cut.After entering the above details the machine processes the paper through he means of roller followed by paper cutting blade.[2]
