@@ -1,7 +1,7 @@
 ## Case Study
 ### 1.Need Statement:"Paper cutting machine"
 
-### 2.Designers:Abhishek Basavaraj,Anusha patil, Aishwarya S R,Akashy kelagade
+### 2.Designers:Abhishek Basavaraj,Anusha patil, Aishwarya S R,Akshay kelagade
 
 ### 3.Clint:KLE Tech
 
@@ -65,7 +65,7 @@ Following is the information obtained through basic research and customer intera
     </tr>
     <tr>
        <td>Machine should be user-friendly</td>
-       <td>The machine </td>
+       <td>The machine should be safe.</td>
     </tr>
     <tr>
         <td>Machine should be affordable.(less cost,less maintainance)</td>
