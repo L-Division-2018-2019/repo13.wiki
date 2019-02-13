@@ -7,10 +7,10 @@
 ![](https://user-images.githubusercontent.com/46966547/52725148-a0df3400-2fd6-11e9-9eed-514777c49a30.PNG)
 
 
-# List of Functions ;
-1)Taking input and validating it.
-2)Processing the paper to next unit after sensing the paper.
-3)Cutting the piece of paper and alert the user when process is done.
+# List of Functions:
+* Taking input and validating it.
+* Processing the paper to next unit after sensing the paper.
+* Cutting the piece of paper and alert the user when process is done.
 
 
 ## Glass box presentation
