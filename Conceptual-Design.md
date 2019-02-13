@@ -28,6 +28,25 @@
            <th>Mean 3</th>
            <th>Mean 4</th>
        </tr>
+       <tr>
+           <td>Input</td>
+           <td>MSP430 Launchpad</td>
+           <td---</td>
+           <td>----</td>
+      </tr>
+      <tr>
+           <td>Processing(Sensing)</td>
+           <td>Stepper motor</td>
+           <td>---</td>
+           <td>----</td>
+      </tr>
+      <tr>
+           <td>Output</td>
+           <td>Blades</td>
+           <td>---</td>
+           <td>----</td>
+          
+          
                       
 
 
