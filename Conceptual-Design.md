@@ -17,7 +17,18 @@
 
 ![](https://user-images.githubusercontent.com/46966547/52724714-e18a7d80-2fd5-11e9-88c9-472158a51e92.PNG)
 
-                         
+ 
+
+# Morphological chart:
+<table>
+       <tr>
+           <th>Function</th>
+           <th>Mean 1</th>
+           <th>Mean 2</th>
+           <th>Mean 3</th>
+           <th>Mean 4</th>
+       </tr>
+                      
 
 
 
