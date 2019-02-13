@@ -5,6 +5,10 @@
 ![](https://user-images.githubusercontent.com/46966547/52723564-c9196380-2fd3-11e9-90ab-3b1a91f171ae.PNG)
 
 ![](https://user-images.githubusercontent.com/46966547/52724116-be130300-2fd4-11e9-91dd-9e0b583df7e9.PNG)
+
+## Glass box presentation
+
+![](https://user-images.githubusercontent.com/46966547/52724714-e18a7d80-2fd5-11e9-88c9-472158a51e92.PNG)
 ### Inputs and Outputs of a system are:
 <table>
    <tr>
