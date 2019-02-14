@@ -52,13 +52,9 @@
            <td>----</td>
            <td>---</td>
      </tr>
-<table>
-
-
-
-          https://user-images.githubusercontent.com/46928010/52763725-f94c1b00-3042-11e9-9dfe-97655c1b345e.PNG![](https://user-images.githubusercontent.com/46928010/52763725-f94c1b00-3042-11e9-9dfe-97655c1b345e.PNG)
+</table>
           
-          
+             ![](https://user-images.githubusercontent.com/46928010/52763725-f94c1b00-3042-11e9-9dfe-97655c1b345e.PNG)        
                       
 
 
