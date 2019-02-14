@@ -33,7 +33,7 @@
        </tr>
        <tr>
            <td>Input</td>
-           <td>https://user-images.githubusercontent.com/46928010/52763554-32d05680-3042-11e9-992a-44d5dd56460d.PNG</td>
+           <td>MSP430 Launchpad</td>
            <td>---</td>
            <td>----</td>
            <td>---</td>
