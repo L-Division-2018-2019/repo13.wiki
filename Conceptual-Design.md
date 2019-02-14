@@ -1,5 +1,8 @@
 # Problem Definition:
 "Design a machine which is portable,affordable and user-friendly.It should be able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-.It should possess the ability  to sense the paper sheets as soon as inserted.Further it should display message to the user if the inserted paper exceeds the  capacity  of the machine and it should ask the user regarding the length and number of pieces of paper that has to be cut.Once the process is done it should display message to the user."
+
+## List of inputs and outputs 
+![](https://user-images.githubusercontent.com/46966547/52759531-30fe9700-3032-11e9-88de-0ee79d785360.PNG)
 ## Black box presentation
 
 ![](https://user-images.githubusercontent.com/46966547/52723564-c9196380-2fd3-11e9-90ab-3b1a91f171ae.PNG)
