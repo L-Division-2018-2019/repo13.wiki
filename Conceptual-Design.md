@@ -34,7 +34,7 @@
        <tr>
            <td>Input</td>
            <td>MSP430Launchpad</td>
-           <td---</td>
+           <td>---</td>
            <td>----</td>
            <td>---</td>
       </tr>
