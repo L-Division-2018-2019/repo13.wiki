@@ -36,11 +36,13 @@
            <td>MSP430Launchpad</td>
            <td---</td>
            <td>----</td>
+           <td>---</td>
       </tr>
       <tr>
            <td>Processing(Sensing)</td>
            <td>Stepper motor</td>
            <td>---</td>
+           <td>----</td>
            <td>----</td>
       </tr>
       <tr>
@@ -48,6 +50,7 @@
            <td>Blades</td>
            <td>---</td>
            <td>----</td>
+           <td>---</td>
      </tr>
 <table>
           
