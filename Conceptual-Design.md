@@ -33,7 +33,7 @@
        </tr>
        <tr>
            <td>Input</td>
-           <td>![](https://user-images.githubusercontent.com/46928010/52759914-a454d880-3033-11e9-96ef-6f6467b3e6a3.PNG)</td>
+           <td>MCP430 Launchpad</td>
            <td---</td>
            <td>----</td>
       </tr>
