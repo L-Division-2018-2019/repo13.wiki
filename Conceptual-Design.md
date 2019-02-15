@@ -51,7 +51,7 @@
            <td>Message</td>
            <td>sound signals</td>
            <td>Voice message</td>
-           <td>Light signals[LED}</td>
+           <td>Light signals[LED]</td>
      </tr>
  <table>
            
