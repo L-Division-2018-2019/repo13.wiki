@@ -33,7 +33,7 @@
              <th>Mean 4</th>
        </tr>
        <tr>
-            <td>Keypad</td>
+            <td>Keypad![](https://user-images.githubusercontent.com/46966547/52848702-62ac5680-3135-11e9-92df-3c10fd06e8a8.PNG)</td>
             <td>voice control</td>
             <td>Touchscreen</td>
             <td>-----</td>
