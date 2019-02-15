@@ -49,7 +49,7 @@
      <tr>
            <td>output</td>
            <td>Message</td>
-           <td>sound signals</td>
+           <td>Buzzer systems</td>
            <td>Voice message</td>
            <td>Light signals[LED]</td>
      </tr>
