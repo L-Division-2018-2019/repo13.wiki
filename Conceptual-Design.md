@@ -24,37 +24,14 @@
  
 
 # Morphological chart:
-<table>
-       <tr>
-           <th>Function</th>
-           <th>Mean 1</th>
-           <th>Mean 2</th>
-           <th>Mean 3</th>
-           <th>Mean 4</th>
-       </tr>
-       <tr>
-           <td>Input</td>
-           <td>MSP430 Launchpad</td>
-           <td>---</td>
-           <td>----</td>
-           <td>---</td>
-      </tr>
-      <tr>
-           <td>Processing(Sensing)</td>
-           <td>Stepper motor</td>
-           <td>---</td>
-           <td>----</td>
-           <td>----</td>
-      </tr>
-      <tr>
-           <td>Output</td>
-           <td>Blades</td>
-           <td>---</td>
-           <td>----</td>
-           <td>---</td>
-     </tr>
-</table>
-          
+
+Function|Mean 1|Mean 2|Mean 3
+-|-|-|-
+Input|MSP430 Launchpad||
+||![anu](https://user-images.githubusercontent.com/46966547/52840174-75fff780-311e-11e9-8e51-cc94584eb17c.PNG)||
+Processing(Sensing)|Stepper motor||
+Output|Blades|| 
+
                   
                       
 
