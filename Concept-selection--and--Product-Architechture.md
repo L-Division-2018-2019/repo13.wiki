@@ -29,7 +29,7 @@
          </tr>
 </table>    
 
-# Pugh chart:
+# PUGH chart:
 <table>
         <tr>
             <th>Objectives</th>
@@ -46,8 +46,7 @@
             <td>----</td>
             <td>----</td>
             <td>----</td>
-            
-       </tr>
+        </tr>
        <tr>
            <td>Portability</td>
            <td>----</td>
@@ -95,6 +94,10 @@
            <td>----</td>
            <td>----</td>
            <td>----</td>
-      </tr>
+       </tr>
 </table>
+       
+# Justification:
+ <table>
+        
              
