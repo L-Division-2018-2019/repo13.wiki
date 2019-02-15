@@ -1,7 +1,7 @@
 # Identified and prioritised Objectives:
 1. safety
-2. Affordable
-3. Portability
+2. Portability
+3. Affordable
 4. Ease of use
 
 
@@ -16,11 +16,11 @@
              <td>----</td>
         </tr>
         <tr>
-             <td>Affordable</td>
+             <td>Portability</td>
              <td>----</td>
         </tr>
         <tr>
-             <td>Portability</td>
+             <td>Affordable</td>
              <td>---</td>
         </tr>
         <tr>
@@ -28,3 +28,46 @@
              <td>-----</td>
          </tr>
 </table>    
+
+# Pugh chart:
+<table>
+        <tr>
+            <th>Objectives</th>
+            <th>Weightage</th>
+            <th>Design idea 1</th>
+            <th>Design idea 2</th>
+            <th>Design idea 3</th>
+            <th>Design idea 4</th>
+        </tr>
+        <tr>
+            <td>safety</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+       </tr>
+       <tr>
+           <td>Portability</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+      </tr>
+      <tr>
+            <td>Affordable</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>  
+            <td>----</td>
+      </tr>
+      <tr>
+            <td>Ease of use</td>  
+            <td>----</td>  
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>  
+      </tr>             
