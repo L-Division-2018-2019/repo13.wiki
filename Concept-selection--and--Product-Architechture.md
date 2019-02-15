@@ -46,6 +46,7 @@
             <td>----</td>
             <td>----</td>
             <td>----</td>
+            
        </tr>
        <tr>
            <td>Portability</td>
@@ -70,4 +71,30 @@
             <td>----</td>
             <td>----</td>
             <td>----</td>  
-      </tr>             
+      </tr>  
+      <tr>
+            <td>+ Score</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+            <td>----</td>
+       </tr>
+       <tr>
+           <td>- Score</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+       </tr>
+       <tr>
+           <td>Total</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+           <td>----</td>
+      </tr>
+</table>
+             
