@@ -98,13 +98,13 @@
 </table>
        
 # Justification:
- <table>
-        <th>
+<table>
+        <tr>
             <th>Design Idea No.</th>
             <th>Objective</th>
             <th>Score given</th>
-            <th>Justification</th>4
-        </th>
+            <th>Justification</th>
+        </tr>
 </table>
             
         
