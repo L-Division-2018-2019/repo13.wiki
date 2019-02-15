@@ -1,8 +1,8 @@
 # Identified and prioritised Objectives:
-1)safety
-2)Affordable
-3)Portability
-4)Ease of use
+1. safety
+2. Affordable
+3. Portability
+4. Ease of use
 
 
 # Weights to the mentioned objectives:
@@ -12,11 +12,11 @@
             <th>Weightage</th>
         </tr>
         <tr>
-             <td>safety<td>
+             <td>safety</td>
              <td>----</td>
         </tr>
         <tr>
-             <td>Affordable<td>
+             <td>Affordable</td>
              <td>----</td>
         </tr>
         <tr>
@@ -28,4 +28,4 @@
              <td>-----</td>
                 
         </tr>
-  </table>    
+</table>    
