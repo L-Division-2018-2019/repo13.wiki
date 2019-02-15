@@ -44,7 +44,7 @@
            <td>Belt drive system</td>
            <td>----</td>
            <td>----</td>
-           <td>-----<td>
+           <td>-----</td>
      </tr>
      <tr>
            <td>output</td>
