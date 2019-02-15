@@ -42,9 +42,9 @@
       <tr>
            <td>processing of paper</td>
            <td>Belt drive system</td>
-           <td>----</td>
-           <td>----</td>
-           <td>-----</td>
+           <td>crank-lever system</td>
+           <td>motor driver system</td>
+           <td></td>
      </tr>
      <tr>
            <td>output</td>
