@@ -26,6 +26,5 @@
         <tr>
              <td>Ease of use</td>
              <td>-----</td>
-                
-        </tr>
+         </tr>
 </table>    
