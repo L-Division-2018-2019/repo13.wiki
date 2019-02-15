@@ -23,15 +23,40 @@
 ![](https://user-images.githubusercontent.com/46966547/52838237-f3743980-3117-11e9-994e-cbd3c2c22af7.PNG)
  
 
-# Morphological chart
-
-Function|Mean 1|Mean 2|Mean 3|Mean 4
--|-|-|-|
+# Morphological chart:
+<table>
+       <tr>
+             <th>Function</th>
+             <th>Mean 1</th>
+             <th>Mean 2</th>
+             <th>Mean 3</th>
+             <th>Mean 4</th>
+       </tr>
+       <tr>
+            <td>Keypad</td>
+            <td>voice control</td>
+            <td>Touchscreen</td>
+            <td>-----</td>
+      </tr>
+      <tr>
+           <td>processing of paper</td>
+           <td>Belt drive system</td>
+           <td>----</td>
+           <td>----</td>
+           <td>-----<td>
+     </tr>
+     <tr>
+           <td>output</td>
+           <td>Message</td>
+           <td>Buzzer</td>
+           <td>Voice message</td>
+           <td>Vibration</td>
+     </tr>
+ <table>
+           
 
                   
-                      
-
-
+                     
 
 
 
