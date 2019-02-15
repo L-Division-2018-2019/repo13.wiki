@@ -37,21 +37,21 @@
             <td>Keypad</td>
             <td>voice control</td>
             <td>Touchscreen</td>
-            <td>-----</td>
+            <td></td>
       </tr>
       <tr>
            <td>processing of paper</td>
            <td>Belt drive system</td>
            <td>crank-lever system</td>
            <td>motor driver system</td>
-           <td></td>
+           <td>chain sprocket system</td>
      </tr>
      <tr>
            <td>output</td>
            <td>Message</td>
-           <td>Buzzer</td>
+           <td>sound signals</td>
            <td>Voice message</td>
-           <td>Vibration</td>
+           <td>Light signals[LED}</td>
      </tr>
  <table>
            
