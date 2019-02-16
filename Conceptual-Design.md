@@ -27,7 +27,7 @@
 Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-
 Input|Keypad|Voice control|Touchscreen|
-|![](https://user-images.githubusercontent.com/46966547/52894746-5f68a780-31d5-11e9-8120-849e185a69cf.PNG)|||
+||![](https://user-images.githubusercontent.com/46966547/52894746-5f68a780-31d5-11e9-8120-849e185a69cf.PNG)|||
            
 
                   
