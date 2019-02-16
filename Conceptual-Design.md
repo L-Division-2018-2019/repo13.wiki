@@ -47,7 +47,7 @@
            <td>chain sprocket system</td>
      </tr>
      <tr>
-           <td>output</td>
+           <td>Output</td>
            <td>Message</td>
            <td>Buzzer systems</td>
            <td>Voice message</td>
