@@ -27,7 +27,7 @@
              <td>Portability</td>
              <td>5</td>
          </tr>
-</table>    
+</table>  
 
 # PUGH chart:
 <table>
@@ -74,7 +74,7 @@
             <td>----</td>
        </tr>
        <tr>
-           <td>- Score</td>
+           <td> - Score </td>
            <td>----</td>
            <td>----</td>
            <td>----</td>
@@ -88,6 +88,7 @@
            <td>----</td>
        </tr>
 </table>
+The Best selected design is 1.  
        
 # Justification:
 <table>
@@ -97,7 +98,27 @@
             <th>Score given</th>
             <th>Justification</th>
         </tr>
-</table>
+        <tr>
+            <td> 1 </td>
+            <td>safety</td>
+            <td> ++   </td>
+            <td>compared to datum,design 1 is superior because it involves usage of less standard materials.</td>
+       </tr>
+       <tr>
+            <td> 1 </td>
+            <td>Ease of use</td>
+            <td>+</td>
+            <td>  </td>
+      </tr>
+      <tr>
+            <td> 1 </td>
+            <td>Affordable</td>
+            <td> + </td>
+            <td>This design uses standard parts which are easily available in stores as compared to datum</td>
+     </tr>
+           
+         
+          
             
         
              
