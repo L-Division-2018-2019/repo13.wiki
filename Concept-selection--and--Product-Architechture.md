@@ -143,7 +143,7 @@
      </tr>
      <tr>
             <td>2</td>
-            <td>Portability</td>
+            <td>Portable</td>
             <td> </td>
             <td> </td>
      </tr>
@@ -154,19 +154,19 @@
             <td></td>
        </tr>
        <tr>
-            <td>  </td>
+            <td>3</td>
             <td>Ease of use</td>
             <td></td>
             <td>  </td>
       </tr>
       <tr>
-            <td>  </td>
+            <td>3</td>
             <td>Affordable</td>
             <td>  </td>
             <td></td>
      </tr>
      <tr>
-            <td>  </td>
+            <td>3</td>
             <td> Portable </td>
             <td>  </td>
             <td> </td>
