@@ -70,7 +70,7 @@
             <td>+ Score</td>
             <td>----</td>
             <td>40</td>
-            <td>Dataum</td>
+            <td>Datum</td>
             <td>2</td>
        </tr>
        <tr>
@@ -88,7 +88,7 @@
            <td>-2</td>
        </tr>
 </table>
-The Best selected design is 1.  
+## The Best selected design is 1.  
        
 # Justification:
 <table>
