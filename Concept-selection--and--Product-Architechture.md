@@ -13,19 +13,19 @@
         </tr>
         <tr>
              <td>safety</td>
-             <td>----</td>
+             <td>9</td>
         </tr>
         <tr>
              <td>Portability</td>
-             <td>----</td>
+             <td>8</td>
         </tr>
         <tr>
              <td>Affordable</td>
-             <td>---</td>
+             <td>6</td>
         </tr>
         <tr>
              <td>Ease of use</td>
-             <td>-----</td>
+             <td>5</td>
          </tr>
 </table>    
 
@@ -41,8 +41,8 @@
         </tr>
         <tr>
             <td>safety</td>
-            <td>----</td>
-            <td>----</td>
+            <td>9</td>
+            <td></td>
             <td>----</td>
             <td>----</td>
             <td>----</td>
