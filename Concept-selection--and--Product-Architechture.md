@@ -1,8 +1,8 @@
 # Identified and prioritised Objectives:
 1. safety
-2. Portability
+2. Ease of use
 3. Affordable
-4. Ease of use
+4. Portability
 
 
 # Weights to the mentioned objectives:
@@ -16,7 +16,7 @@
              <td>9</td>
         </tr>
         <tr>
-             <td>Portability</td>
+             <td>Ease of use</td>
              <td>8</td>
         </tr>
         <tr>
@@ -24,7 +24,7 @@
              <td>6</td>
         </tr>
         <tr>
-             <td>Ease of use</td>
+             <td>Portability</td>
              <td>5</td>
          </tr>
 </table>    
@@ -37,43 +37,37 @@
             <th>Design idea 1</th>
             <th>Design idea 2</th>
             <th>Design idea 3</th>
-            <th>Design idea 4</th>
         </tr>
         <tr>
             <td>safety</td>
             <td>9</td>
-            <td></td>
+            <td>++</td>
             <td>----</td>
-            <td>----</td>
-            <td>----</td>
+            <td>+</td>
         </tr>
        <tr>
-           <td>Portability</td>
+           <td>Ease of use</td>
            <td>8</td>
-           <td>----</td>
-           <td>----</td>
-           <td>----</td>
-           <td>----</td>
+           <td>+</td>
+           <td>-</td>
+           <td>0</td>
       </tr>
       <tr>
             <td>Affordable</td>
             <td>6</td>
-            <td>----</td>
-            <td>----</td>
-            <td>----</td>  
-            <td>----</td>
+            <td>0</td>
+            <td>-</td>
+            <td>-</td>  
       </tr>
       <tr>
-            <td>Ease of use</td>  
+            <td>Portability</td>  
             <td>5</td>  
-            <td>----</td>
-            <td>----</td>
-            <td>----</td>
-            <td>----</td>  
+            <td>++</td>
+            <td>-</td>
+            <td>-</td>
       </tr>  
       <tr>
             <td>+ Score</td>
-            <td>----</td>
             <td>----</td>
             <td>----</td>
             <td>----</td>
@@ -85,11 +79,9 @@
            <td>----</td>
            <td>----</td>
            <td>----</td>
-           <td>----</td>
        </tr>
        <tr>
            <td>Total</td>
-           <td>----</td>
            <td>----</td>
            <td>----</td>
            <td>----</td>
