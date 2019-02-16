@@ -24,36 +24,10 @@
  
 
 # Morphological chart:
-<table>
-       <tr>
-             <th>Function</th>
-             <th>Mean 1</th>
-             <th>Mean 2</th>
-             <th>Mean 3</th>
-             <th>Mean 4</th>
-       </tr>
-       <tr>
-            <td>Input</td>
-            <td>Keypad</td>
-            <td>voice control</td>
-            <td>Touchscreen</td>
-            <td></td>
-      </tr>
-      <tr>
-           <td>processing of paper</td>
-           <td>Belt drive system</td>
-           <td>crank-lever system</td>
-           <td>motor driver system</td>
-           <td>chain sprocket system</td>
-     </tr>
-     <tr>
-           <td>Output</td>
-           <td>Message</td>
-           <td>Buzzer systems</td>
-           <td>Voice message</td>
-           <td>Light signals[LED]</td>
-     </tr>
- <table>
+Function|Mean 1|Mean 2|Mean 3|Mean 4
+-|-|-|-|-
+Input|Keypad|Voice control|Touchscreen|
+|![](https://user-images.githubusercontent.com/46966547/52894746-5f68a780-31d5-11e9-8120-849e185a69cf.PNG)|||
            
 
                   
