@@ -49,7 +49,7 @@
         </tr>
        <tr>
            <td>Portability</td>
-           <td>----</td>
+           <td>8</td>
            <td>----</td>
            <td>----</td>
            <td>----</td>
@@ -57,7 +57,7 @@
       </tr>
       <tr>
             <td>Affordable</td>
-            <td>----</td>
+            <td>6</td>
             <td>----</td>
             <td>----</td>
             <td>----</td>  
@@ -65,7 +65,7 @@
       </tr>
       <tr>
             <td>Ease of use</td>  
-            <td>----</td>  
+            <td>5</td>  
             <td>----</td>
             <td>----</td>
             <td>----</td>
