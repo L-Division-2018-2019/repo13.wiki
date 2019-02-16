@@ -116,6 +116,38 @@ The Best selected design is 1.
             <td> + </td>
             <td>This design uses standard parts which are easily available in stores as compared to datum</td>
      </tr>
+     <tr>
+            <td> 1 </td>
+            <td> Portable </td>
+            <td> ++ </td>
+            <td> This design weighs much less as compared to datum </td>
+     </tr>
+     <tr>
+            <td> 2</td>
+            <td>safety</td>
+            <td>    </td>
+            <td></td>
+       </tr>
+       <tr>
+            <td> 2 </td>
+            <td>Ease of use</td>
+            <td></td>
+            <td>  </td>
+      </tr>
+      <tr>
+            <td> 2 </td>
+            <td>Affordable</td>
+            <td> </td>
+            <td> </td>
+     </tr>
+     <tr>
+            <td>2</td>
+            <td>Portability</td>
+            <td> </td>
+            <td> </td>
+     </tr>
+          
+
            
          
           
