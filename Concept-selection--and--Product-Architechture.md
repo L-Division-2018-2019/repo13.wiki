@@ -74,7 +74,7 @@
             <td>2</td>
        </tr>
        <tr>
-           <td> - Score </td>
+           <td>- Score</td>
            <td>--</td>
            <td>0</td>
            <td>0</td>
@@ -88,7 +88,8 @@
            <td>-2</td>
        </tr>
 </table>
-## The Best selected design is 1.  
+
+# The Best selected design is 1.  
        
 # Justification:
 <table>
@@ -144,6 +145,30 @@
             <td>2</td>
             <td>Portability</td>
             <td> </td>
+            <td> </td>
+     </tr>
+     <tr>
+            <td> 3 </td>
+            <td>safety</td>
+            <td>    </td>
+            <td></td>
+       </tr>
+       <tr>
+            <td>  </td>
+            <td>Ease of use</td>
+            <td></td>
+            <td>  </td>
+      </tr>
+      <tr>
+            <td>  </td>
+            <td>Affordable</td>
+            <td>  </td>
+            <td></td>
+     </tr>
+     <tr>
+            <td>  </td>
+            <td> Portable </td>
+            <td>  </td>
             <td> </td>
      </tr>
           
