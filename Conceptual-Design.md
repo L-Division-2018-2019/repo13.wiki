@@ -20,7 +20,7 @@
 ## Glass box presentation
 
 
-![](https://user-images.githubusercontent.com/46966547/52838237-f3743980-3117-11e9-994e-cbd3c2c22af7.PNG)
+
  
 
 # Morphological chart:
