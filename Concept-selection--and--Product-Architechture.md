@@ -171,7 +171,38 @@
             <td>  </td>
             <td> </td>
      </tr>
-          
+</table>
+
+
+# Identified Sub systems are:
+<table>
+       <tr>
+           <th>Sl.no</th>
+           <th>Sub-System name</th>
+       </tr>
+       <tr>
+           <td>1</td>
+           <td>Sensing system</td>
+       </tr>
+       <tr>
+           <td>2</td>
+           <td>Rolling system</td>
+       </tr>
+        <tr>
+           <td>3</td>
+           <td>Validating system</td>
+       </tr>
+        <tr>
+           <td>4</td>
+           <td>cutting system</td>
+       </tr>
+</table>
+
+       
+            
+            
+            
+         
 
            
          
