@@ -17,7 +17,7 @@
 
 ![](https://user-images.githubusercontent.com/46966547/52838423-afcdff80-3118-11e9-8e5a-a5d833d49c66.PNG)
 
-## Glass box presentation
+## Glass box presentation:
 
 ![](https://user-images.githubusercontent.com/46966547/52895873-56340680-31e6-11e9-95ff-38814ac33a54.PNG)
 
