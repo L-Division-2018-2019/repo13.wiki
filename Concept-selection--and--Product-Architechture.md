@@ -234,6 +234,131 @@
           <td>   </td>
      </tr>
 </table>
+## Explanation:
+
+
+
+
+<table>
+      <tr>
+           <th> Sub -system 2</th>
+       </tr>
+       <tr>
+           <th>            </th>
+           <th>Sub system 1</th>
+           <th>Sub system 3</th>
+           <th>Sub system 4</th>
+      </tr>
+      <tr>
+          <td>Energy interaction</td>
+          <td>  </td>
+          <td> 1 </td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Data interaction</td>
+          <td>  </td>
+          <td> </td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Material interaction</td>
+          <td> 1 </td>
+          <td> </td>
+          <td> 1  </td>
+     </tr>
+     <tr>
+          <td>Spatial interaction</td>
+          <td>1</td>
+          <td>  </td>
+          <td>   </td>
+     </tr>
+</table>
+
+## Explanation:
+
+
+
+
+<table>
+       <tr>
+           <th> Sub -system 3</th>
+       </tr>
+       <tr>
+           <th>            </th>
+           <th>Sub system 1</th>
+           <th>Sub system 2</th>
+           <th>Sub system 4</th>
+      </tr>
+      <tr>
+          <td>Energy interaction</td>
+          <td> 1 </td>
+          <td> 1 </td>
+          <td>  1 </td>
+     </tr>
+     <tr>
+          <td>Data interaction</td>
+          <td>  </td>
+          <td> </td>
+          <td>  1 </td>
+     </tr>
+     <tr>
+          <td>Material interaction</td>
+          <td>  </td>
+          <td> </td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Spatial interaction</td>
+          <td>  </td>
+          <td>  </td>
+          <td>   </td>
+     </tr>
+</table>
+
+## Explanation:
+
+
+<table>
+ <tr>
+           <th> Sub -system 4</th>
+       </tr>
+       <tr>
+           <th>            </th>
+           <th>Sub system 1</th>
+           <th>Sub system 2</th>
+           <th>Sub system 3</th>
+      </tr>
+      <tr>
+          <td>Energy interaction</td>
+          <td>  </td>
+          <td>  </td>
+          <td> 1  </td>
+     </tr>
+     <tr>
+          <td>Data interaction</td>
+          <td>  </td>
+          <td> </td>
+          <td>  1 </td>
+     </tr>
+     <tr>
+          <td>Material interaction</td>
+          <td> 1 </td>
+          <td> 1</td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Spatial interaction</td>
+          <td> 1 </td>
+          <td>  </td>
+          <td>   </td>
+     </tr>
+</table>
+
+
+
+
+
      
         
       
