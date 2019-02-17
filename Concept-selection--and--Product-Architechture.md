@@ -43,7 +43,7 @@
             <td>9</td>
             <td>++</td>
             <td>Datum</td>
-            <td>+</td>
+            <td>++</td>
         </tr>
        <tr>
            <td>Ease of use</td>
@@ -57,35 +57,35 @@
             <td>6</td>
             <td>+</td>
             <td>Datum</td>
-            <td>-</td>  
+            <td>+</td>  
       </tr>
       <tr>
             <td>Portability</td>  
             <td>5</td>  
             <td>++</td>
             <td>Datum</td>
-            <td>-</td>
+            <td>+</td>
       </tr>  
       <tr>
             <td>+ Score</td>
             <td>----</td>
             <td>42</td>
             <td>Datum</td>
-            <td>9</td>
+            <td>29</td>
        </tr>
        <tr>
            <td>- Score</td>
            <td>----</td>
            <td>0</td>
            <td>Datum</td>
-           <td>-11</td>
+           <td>0</td>
        </tr>
        <tr>
            <td>Total</td>
            <td>----</td>
            <td>42</td>
            <td>0</td>
-           <td>-2</td>
+           <td>29</td>
        </tr>
 </table>
 
