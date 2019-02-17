@@ -235,10 +235,7 @@
      </tr>
 </table>
 
-##Explanation:
-
-
-
+## Explanation:
 
 <table>
       <tr>
