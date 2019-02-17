@@ -197,6 +197,22 @@
            <td>cutting system</td>
        </tr>
 </table>
+# Interaction Details:
+<table>
+       <tr>
+           <th> Sub -system 1</th>
+       </tr>
+       <tr>
+           <th>            </th>
+           <th>Sub system 2</th>
+           <th>Sub system 3</th>
+           <th>Sub system 4</th>
+      </tr>
+      
+            
+           
+      
+ 
 
        
             
