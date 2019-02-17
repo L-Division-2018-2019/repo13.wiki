@@ -5,7 +5,7 @@
 4. Portability
 
 
-# Weights to the mentioned objectives:
+## # Weights to the mentioned objectives:
 <table>
         <tr>
             <th>Objectives</th>
@@ -174,7 +174,7 @@
 </table>
 
 
-# Identified Sub systems are:
+## Identified Sub systems are:
 <table>
        <tr>
            <th>Sl.no</th>
@@ -201,13 +201,13 @@
 # Interaction Details:
 <table>
        <tr>
-           <th> Sub -system 1</th>
+           <th> Sensing system</th>
        </tr>
        <tr>
            <th>            </th>
-           <th>Sub system 2</th>
-           <th>Sub system 3</th>
-           <th>Sub system 4</th>
+           <th>Rolling system</th>
+           <th>Validating system</th>
+           <th>Cutting system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
@@ -241,13 +241,13 @@ while energy interaction exists between sensing system and validation system i.e
 
 <table>
       <tr>
-           <th> Sub -system 2</th>
+           <th> Rolling system</th>
        </tr>
        <tr>
            <th>            </th>
-           <th>Sub system 1</th>
-           <th>Sub system 3</th>
-           <th>Sub system 4</th>
+           <th>Sensing system</th>
+           <th>Validating system</th>
+           <th>Cutting system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
@@ -280,13 +280,13 @@ Rollers and blades are interact with each other through material(paper) and spat
 while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino after user input it gets transferred to stepper motors in order to drive rollers.  
  <table>
        <tr>
-           <th> Sub -system 3</th>
+           <th>Validating system</th>
        </tr>
        <tr>
            <th>            </th>
-           <th>Sub system 1</th>
-           <th>Sub system 2</th>
-           <th>Sub system 4</th>
+           <th>Sensing system</th>
+           <th>Rolling system</th>
+           <th>Cutting system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
@@ -319,13 +319,13 @@ Validation system has energy interaction with rolling system ,and with sensing s
 
 <table>
  <tr>
-           <th> Sub -system 4</th>
+           <th>Cutting system</th>
        </tr>
        <tr>
            <th>            </th>
-           <th>Sub system 1</th>
-           <th>Sub system 2</th>
-           <th>Sub system 3</th>
+           <th>Sensing system</th>
+           <th>Rolling system</th>
+           <th>Validating system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
