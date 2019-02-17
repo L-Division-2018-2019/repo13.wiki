@@ -278,12 +278,7 @@ while energy interaction exists between sensing system and validation system i.e
 ## Explanation 2:
     rollers and blades are interact with each other through material(paper) and spatial interaction .Because both the sub systems rolling system and paper cutting system have one degree of freedom.
      while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino after user input it gets transferred to stepper motors in order to drive rollers.  
-          
-
-
-
-
-<table>
+ <table>
        <tr>
            <th> Sub -system 3</th>
        </tr>
