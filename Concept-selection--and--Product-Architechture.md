@@ -211,27 +211,27 @@
       </tr>
       <tr>
           <td>Energy interaction</td>
-          <td>  </td>
+          <td> 0 </td>
           <td> 1 </td>
-          <td>   </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Data interaction</td>
-          <td>  </td>
-          <td> </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Material interaction</td>
           <td> 1 </td>
-          <td> </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
-          <td>  </td>
-          <td>  </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
 </table>
 
@@ -249,27 +249,27 @@
       </tr>
       <tr>
           <td>Energy interaction</td>
-          <td>  </td>
+          <td> 0 </td>
           <td> 1 </td>
-          <td>   </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Data interaction</td>
-          <td>  </td>
-          <td> </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Material interaction</td>
           <td> 1 </td>
-          <td> </td>
-          <td> 1  </td>
+          <td> 0 </td>
+          <td> 1 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
-          <td>1</td>
-          <td>  </td>
-          <td>   </td>
+          <td> 1 </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
 </table>
 
@@ -296,21 +296,21 @@
      </tr>
      <tr>
           <td>Data interaction</td>
-          <td>  </td>
-          <td> </td>
-          <td>  1 </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 1 </td>
      </tr>
      <tr>
           <td>Material interaction</td>
-          <td>  </td>
-          <td> </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
-          <td>  </td>
-          <td>  </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
 </table>
 
@@ -329,27 +329,27 @@
       </tr>
       <tr>
           <td>Energy interaction</td>
-          <td>  </td>
-          <td>  </td>
-          <td> 1  </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 1 </td>
      </tr>
      <tr>
           <td>Data interaction</td>
-          <td>  </td>
-          <td> </td>
-          <td>  1 </td>
+          <td> 0 </td>
+          <td> 0 </td>
+          <td> 1 </td>
      </tr>
      <tr>
           <td>Material interaction</td>
           <td> 1 </td>
-          <td> 1</td>
-          <td>   </td>
+          <td> 1 </td>
+          <td> 0 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
           <td> 1 </td>
-          <td>  </td>
-          <td>   </td>
+          <td> 0 </td>
+          <td> 0 </td>
      </tr>
 </table>
 
