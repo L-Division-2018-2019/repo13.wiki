@@ -24,8 +24,8 @@
  
 
 # Morphological chart:
-Function|Mean 1|Mean 2|Mean 3|Mean 4
--|-|-|-|-
+Function|Mean 1|Mean 2|Mean 3
+-|-|-|-
 Input|Keypad|Voice control|Touchscreen
 ||![](https://user-images.githubusercontent.com/46966547/52894746-5f68a780-31d5-11e9-8120-849e185a69cf.PNG)|![](https://user-images.githubusercontent.com/46966547/52894818-3dbbf000-31d6-11e9-9af7-d9b4af4993fc.PNG)|![](https://user-images.githubusercontent.com/46966547/52894864-e8cca980-31d6-11e9-874f-87880d72f713.PNG)
 Processing of paper|Belt drive system|Crank and rod system|Roller
