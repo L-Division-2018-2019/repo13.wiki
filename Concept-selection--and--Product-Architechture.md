@@ -70,21 +70,21 @@
             <td>+ Score</td>
             <td>----</td>
             <td>42</td>
-            <td>----</td>
+            <td>Datum</td>
             <td>9</td>
        </tr>
        <tr>
            <td>- Score</td>
            <td>----</td>
            <td>0</td>
-           <td>----</td>
+           <td>Datum</td>
            <td>-11</td>
        </tr>
        <tr>
            <td>Total</td>
            <td>----</td>
            <td>42</td>
-           <td>----</td>
+           <td>0</td>
            <td>-2</td>
        </tr>
 </table>
