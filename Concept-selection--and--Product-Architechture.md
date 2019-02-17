@@ -208,6 +208,34 @@
            <th>Sub system 3</th>
            <th>Sub system 4</th>
       </tr>
+      <tr>
+          <td>Energy interaction</td>
+          <td>  </td>
+          <td> 1 </td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Data interaction</td>
+          <td>  </td>
+          <td> </td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Material interaction</td>
+          <td> 1 </td>
+          <td> </td>
+          <td>   </td>
+     </tr>
+     <tr>
+          <td>Spatial interaction</td>
+          <td>  </td>
+          <td>  </td>
+          <td>   </td>
+     </tr>
+</table>
+     
+        
+      
       
             
            
