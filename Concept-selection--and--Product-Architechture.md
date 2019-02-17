@@ -236,6 +236,8 @@
 </table>
 
 ## Explanation 1:
+sensing system interacts with rolling system through material point of view because first papers are sensed through sensors then they are processed to rolling system(rollers).
+while energy interaction exists between sensing system and validation system i.e electrical energy gets transferred .cutting system and sensing system interact with each other through material(paper).   
 
 <table>
       <tr>
@@ -274,6 +276,9 @@
 </table>
 
 ## Explanation 2:
+    rollers and blades are interact with each other through material(paper) and spatial interaction .Because both the sub systems rolling system and paper cutting system have one degree of freedom.
+     while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino after user input it gets transferred to stepper motors in order to drive rollers.  
+          
 
 
 
@@ -315,7 +320,7 @@
 </table>
 
 ## Explanation 3:
-
+validation system has energy interaction with rolling system ,and with sensing system ,while it has only data as well energy interaction with paper cutting system.
 
 <table>
  <tr>
@@ -354,7 +359,8 @@
 </table>
 
 ## Explanation 4:
-
+  paper cutting system has material as well as spatial interaction with roller system .While it has material interaction with sensing system.
+  lastly paper cutting system has energy and data interaction with paper cutting system. 
 
 
      
