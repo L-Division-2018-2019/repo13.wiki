@@ -131,31 +131,31 @@
      <tr>
             <td> 2</td>
             <td>safety</td>
-            <td>    </td>
-            <td></td>
+            <td>----</td>
+            <td>Datum</td>
        </tr>
        <tr>
             <td> 2 </td>
             <td>Ease of use</td>
-            <td></td>
-            <td>  </td>
+            <td>---</td>
+            <td>Datum</td>
       </tr>
       <tr>
             <td> 2 </td>
             <td>Affordable</td>
-            <td> </td>
-            <td> </td>
+            <td>---</td>
+            <td>Datum</td>
      </tr>
      <tr>
             <td>2</td>
             <td>Portable</td>
-            <td> </td>
-            <td> </td>
+            <td>---</td>
+            <td>Datum</td>
      </tr>
      <tr>
             <td> 3 </td>
             <td>safety</td>
-            <td>    </td>
+            <td>++</td>
             <td></td>
        </tr>
        <tr>
