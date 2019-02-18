@@ -152,13 +152,13 @@
             <td> 3 </td>
             <td>safety</td>
             <td>++</td>
-            <td></td>
+            <td>This machine less contact of certain parts as compared to datum and hence it is safe. </td>
        </tr>
        <tr>
             <td>3</td>
             <td>Ease of use</td>
             <td>0</td>
-            <td>This machine as well as datum can be used with great use</td>
+            <td>This machine has less power requirements as compared to datum and hence it is easy to use.</td>
       </tr>
       <tr>
             <td>3</td>
