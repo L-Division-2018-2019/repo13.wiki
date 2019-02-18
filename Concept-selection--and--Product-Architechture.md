@@ -10,7 +10,7 @@
 4. Portability
 
 
-## # Weights to the mentioned objectives:
+## Weights to the mentioned objectives:
 <table>
         <tr>
             <th>Objectives</th>
