@@ -110,7 +110,7 @@
             <td> 1 </td>
             <td>Ease of use</td>
             <td>+</td>
-            <td>  </td>
+            <td>This machine works on principle of rolling for paper processing as compared to datum.Hence it is easy to use</td>
       </tr>
       <tr>
             <td> 1 </td>
