@@ -164,7 +164,7 @@
             <td>3</td>
             <td>Affordable</td>
             <td> + </td>
-            <td>since this machine uses less parts and since probability wear and tear of parts is less as the system is automatic it is affordable</td>
+            <td>since this machine uses less parts and since probability of wear and tear of parts is less as the system is automatic it is affordable</td>
      </tr>
      <tr>
             <td>3</td>
