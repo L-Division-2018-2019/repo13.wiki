@@ -204,7 +204,6 @@
        </tr>
 </table>
 
-![](https://user-images.githubusercontent.com/46966547/52946194-7526ca00-3399-11e9-9275-30fde831002d.PNG)
 # Interaction Details:
 <table>
        <tr>
