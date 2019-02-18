@@ -158,7 +158,7 @@
             <td>3</td>
             <td>Ease of use</td>
             <td>0</td>
-            <td>This machine has less power requirements as compared to datum and hence it is easy to use.</td>
+            <td>This machine has equal power requirements hence it is easy to use.</td>
       </tr>
       <tr>
             <td>3</td>
@@ -166,7 +166,7 @@
             <td> + </td>
             <td>since this machine uses less parts and since probability of wear and tear of parts is less as the system is automatic it is affordable</td>
      </tr>
-     <tr>
+     <t
             <td>3</td>
             <td> Portable </td>
             <td>+</td>
