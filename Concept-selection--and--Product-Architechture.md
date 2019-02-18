@@ -204,6 +204,12 @@
        </tr>
 </table>
 
+
+## Function tree Vs components
+
+
+
+
 # Interaction Details:
 <table>
        <tr>
