@@ -164,13 +164,15 @@
             <td>3</td>
             <td>Affordable</td>
             <td> + </td>
-            <td>since this machine uses less parts and since probability of wear and tear of parts is less as the system is automatic it is affordable</td>
+            <td>since this machine uses less parts and since probability of wear and tear of parts is less as the 
+                system  is automatic it is affordable</td>
      </tr>
      <t
             <td>3</td>
             <td> Portable </td>
             <td>+</td>
-            <td>since this machine has less metal parts,hence the weight of the machine is less and hence it is portable</td>
+            <td>since this machine has less metal parts,hence the weight of the machine is less and hence it
+                is  portable</td>
      </tr>
 </table>
 
