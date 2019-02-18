@@ -207,7 +207,7 @@
 
 ## Function tree Vs components
 
-
+![](https://user-images.githubusercontent.com/46966547/52958329-e5454800-33b9-11e9-9592-2d7d7c05aa40.PNG)
 
 
 # Interaction Details:
