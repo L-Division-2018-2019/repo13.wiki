@@ -167,7 +167,7 @@
             <td>since this machine uses less parts and since probability of wear and tear of parts is less as the 
                 system  is automatic it is affordable</td>
      </tr>
-     <t
+     <tr>
             <td>3</td>
             <td> Portable </td>
             <td>+</td>
