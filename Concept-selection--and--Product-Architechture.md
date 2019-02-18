@@ -92,12 +92,6 @@
 </table>
 
  ### The Best selected design is 1.  
-
-# Glass Box
-
-![](https://user-images.githubusercontent.com/46966547/52934024-4568c980-337b-11e9-9c08-de6dbc84e160.PNG)
-
-       
 # Justification:
 <table>
         <tr>
@@ -180,6 +174,9 @@
      </tr>
 </table>
 
+# Glass Box
+
+![](https://user-images.githubusercontent.com/46966547/52934024-4568c980-337b-11e9-9c08-de6dbc84e160.PNG)
 
 ## Identified Sub systems are:
 <table>
@@ -204,6 +201,7 @@
            <td>cutting system</td>
        </tr>
 </table>
+
 
 # Interaction Details:
 <table>
