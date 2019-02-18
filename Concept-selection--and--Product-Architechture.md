@@ -161,20 +161,20 @@
        <tr>
             <td>3</td>
             <td>Ease of use</td>
-            <td></td>
-            <td>  </td>
+            <td>0</td>
+            <td>This machine as well as datum can be used with great use</td>
       </tr>
       <tr>
             <td>3</td>
             <td>Affordable</td>
-            <td>  </td>
-            <td></td>
+            <td> + </td>
+            <td>since this machine uses less parts and since probability wear and tear of parts is less as the system is automatic it is affordable</td>
      </tr>
      <tr>
             <td>3</td>
             <td> Portable </td>
-            <td>  </td>
-            <td> </td>
+            <td>+</td>
+            <td>since this machine has less metal parts,hence the weight of the machine is less and hence it is portable</td>
      </tr>
 </table>
 
