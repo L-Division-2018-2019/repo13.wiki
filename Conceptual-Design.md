@@ -36,7 +36,8 @@ Output|Message|Buzzer system|Light signals(LED)
 ###  Design 1:                 
   ![](https://user-images.githubusercontent.com/46966547/53109213-68070800-355e-11e9-8b2b-6eabfed431f8.PNG)                   
 
-
+### Design 2:
+![](https://user-images.githubusercontent.com/46966547/53109465-f2e80280-355e-11e9-8087-4487bf69f111.PNG)
 
 
 
