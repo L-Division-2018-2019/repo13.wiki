@@ -366,7 +366,7 @@ Validation system has energy interaction with rolling system ,and with sensing s
 </table>
 
 ## Explanation:
-  Paper cutting system has material as well as spatial interaction with sensing system .While it has material interaction with sensing system.
+  Paper cutting system has material as well as spatial interaction with sensing system .While it has material interaction with rolling system.
   lastly paper cutting system has energy and data interaction with paper cutting system. 
 
 
