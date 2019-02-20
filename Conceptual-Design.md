@@ -29,7 +29,7 @@ Function|Mean 1|Mean 2|Mean 3
 Input|Keypad|Voice control|Touchscreen
 ||![](https://user-images.githubusercontent.com/46966547/52894746-5f68a780-31d5-11e9-8120-849e185a69cf.PNG)|![](https://user-images.githubusercontent.com/46966547/52894818-3dbbf000-31d6-11e9-9af7-d9b4af4993fc.PNG)|![](https://user-images.githubusercontent.com/46966547/52894864-e8cca980-31d6-11e9-874f-87880d72f713.PNG)
 Processing of paper|Geneva mechanism|Crank and rod system|Roller
-|||![](https://user-images.githubusercontent.com/46966547/52913076-279a5680-32e0-11e9-8ffb-272655e04a67.PNG)|![](https://user-images.githubusercontent.com/46966547/52896069-a6ac6380-31e8-11e9-8812-e2dd4fb2b247.PNG)
+||![](https://user-images.githubusercontent.com/46966547/53110920-0f396e80-3562-11e9-8ec1-fba5c0c48b0f.PNG)|![](https://user-images.githubusercontent.com/46966547/52913076-279a5680-32e0-11e9-8ffb-272655e04a67.PNG)|![](https://user-images.githubusercontent.com/46966547/52896069-a6ac6380-31e8-11e9-8812-e2dd4fb2b247.PNG)
 Output|Message|Buzzer system|Light signals(LED)
 ||![](https://user-images.githubusercontent.com/46966547/52915340-d2b70a00-32f8-11e9-94c0-af60ac2719aa.PNG)|![](https://user-images.githubusercontent.com/46966547/52894980-38ac7000-31d9-11e9-8ae0-c63226d13ee1.PNG)|![](https://user-images.githubusercontent.com/46966547/52895434-6f39b900-31e0-11e9-9bbb-662663b3feb0.PNG)          
 
