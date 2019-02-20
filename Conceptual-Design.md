@@ -33,8 +33,8 @@ Processing of paper|Belt drive system|Crank and rod system|Roller
 Output|Message|Buzzer system|Light signals(LED)
 ||![](https://user-images.githubusercontent.com/46966547/52915340-d2b70a00-32f8-11e9-94c0-af60ac2719aa.PNG)|![](https://user-images.githubusercontent.com/46966547/52894980-38ac7000-31d9-11e9-8ae0-c63226d13ee1.PNG)|![](https://user-images.githubusercontent.com/46966547/52895434-6f39b900-31e0-11e9-9bbb-662663b3feb0.PNG)          
 
-                  
-                     
+###  Design 1:                 
+  ![](https://user-images.githubusercontent.com/46966547/53109213-68070800-355e-11e9-8b2b-6eabfed431f8.PNG)                   
 
 
 
