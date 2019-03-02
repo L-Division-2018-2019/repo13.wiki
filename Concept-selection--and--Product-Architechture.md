@@ -176,7 +176,7 @@
      </tr>
 </table>
 
-# Glass Box
+# Glass Box:
 
 ![](https://user-images.githubusercontent.com/46966547/52934024-4568c980-337b-11e9-9c08-de6dbc84e160.PNG)
 
@@ -218,7 +218,7 @@
            <th>            </th>
            <th>Rolling system</th>
            <th>Validating system</th>
-           <th>Cutting system</th>
+           <th>crank and rod system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
@@ -248,7 +248,7 @@
 
 ## Explanation:
 Sensing system interacts with rolling system through material point of view because first papers are sensed through sensors then they are processed to rolling system(rollers).
-while energy interaction exists between sensing system and validation system i.e electrical energy gets transferred .cutting system and sensing system interact with each other through material(paper).   
+while energy interaction exists between sensing system and validation system i.e electrical energy gets transferred .paper cutting system and sensing system interact with each other through material(paper).   
 
 <table>
       <tr>
