@@ -218,7 +218,7 @@
            <th>            </th>
            <th>Rolling system</th>
            <th>Validating system</th>
-           <th>crank and rod system</th>
+           <th>cutting system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
