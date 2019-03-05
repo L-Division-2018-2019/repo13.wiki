@@ -55,12 +55,14 @@
            <td>+</td>
            <td>Datum</td>
            <td>0</td>
+           <td>+</td>
       </tr>
       <tr>
             <td>Affordable</td>
             <td>6</td>
             <td>+</td>
             <td>Datum</td>
+            <td>+</td>
             <td>+</td>  
       </tr>
       <tr>
@@ -69,6 +71,7 @@
             <td>++</td>
             <td>Datum</td>
             <td>+</td>
+            <td>+</td>
       </tr>  
       <tr>
             <td>+ Score</td>
@@ -76,12 +79,14 @@
             <td>42</td>
             <td>Datum</td>
             <td>29</td>
+            <td>28</td>
        </tr>
        <tr>
            <td>- Score</td>
            <td>----</td>
            <td>0</td>
            <td>Datum</td>
+           <td>0</td>
            <td>0</td>
        </tr>
        <tr>
@@ -90,6 +95,7 @@
            <td>42</td>
            <td>0</td>
            <td>29</td>
+           <td>28</td>
        </tr>
 </table>
 
