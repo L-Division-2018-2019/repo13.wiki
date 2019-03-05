@@ -231,7 +231,7 @@
        </tr>
         <tr>
            <td>4</td>
-           <td>cutting system</td>
+           <td>cutting system(crank and rod mechanism)</td>
        </tr>
 </table>
 
