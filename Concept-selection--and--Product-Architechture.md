@@ -39,6 +39,7 @@
             <th>Design idea 1</th>
             <th>Design idea 2</th>
             <th>Design idea 3</th>
+            <th>design idea 4</th>
         </tr>
         <tr>
             <td>safety</td>
@@ -46,6 +47,7 @@
             <td>++</td>
             <td>Datum</td>
             <td>++</td>
+            <td>+</td>
         </tr>
        <tr>
            <td>Ease of use</td>
