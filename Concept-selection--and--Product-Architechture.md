@@ -179,14 +179,14 @@
             <td>3</td>
             <td> Portable </td>
             <td>+</td>
-            <td>since this machine has less metal parts,hence the weight of the machine is less and hence it
+            <td>Since this machine has less metal parts,hence the weight of the machine is less and hence it
                 is  portable</td>
      </tr>
      <tr>
             <td>4</td>
             <td>safety</td>
             <td>+</td>
-            <td>this machine is less safer than the datum because it involves usage of more standard materials</td>
+            <td>This machine is less safer than the datum because it involves usage of more standard materials</td>
     </tr>
     <tr>
            <td>4</td>
@@ -198,13 +198,13 @@
           <td>4</td>
           <td>affordable</td>
           <td>+</td>
-          <td>this machine comprises of more parts like belt drive and rolling system hence it is affordable as compared to datum</td>
+          <td>This machine comprises of more parts like belt drive and rolling system,hence it is affordable as compared to datum</td>
  </tr>
 <tr>
          <td>4</td>
          <td>portable</td>
          <td>+</td>
-         <td>since it contain more part hence the weight of the machine is more and it is more portable than the datum</td>
+         <td>Since it is made up of  bulky materials,hence the weight of the machine is more and it is more portable than the datum</td>
 </table>
 
 # Glass Box:
