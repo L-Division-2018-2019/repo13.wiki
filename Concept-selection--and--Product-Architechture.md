@@ -44,62 +44,62 @@
         <tr>
             <td>safety</td>
             <td>9</td>
-            <td>++</td>
             <td>Datum</td>
+            <td>++</td>
             <td>++</td>
             <td>+</td>
         </tr>
        <tr>
            <td>Ease of use</td>
            <td>8</td>
-           <td>+</td>
            <td>Datum</td>
+           <td>+</td>
            <td>0</td>
            <td>+</td>
       </tr>
       <tr>
             <td>Affordable</td>
             <td>6</td>
-            <td>+</td>
             <td>Datum</td>
+            <td>+</td>
             <td>+</td>
             <td>+</td>  
       </tr>
       <tr>
             <td>Portability</td>  
             <td>5</td>  
-            <td>++</td>
             <td>Datum</td>
+            <td>++</td>
             <td>+</td>
             <td>+</td>
       </tr>  
       <tr>
             <td>+ Score</td>
             <td>----</td>
-            <td>42</td>
             <td>Datum</td>
+            <td>42</td>
             <td>29</td>
             <td>28</td>
        </tr>
        <tr>
            <td>- Score</td>
            <td>----</td>
-           <td>0</td>
            <td>Datum</td>
+           <td>0</td>
            <td>0</td>
            <td>0</td>
        </tr>
        <tr>
            <td>Total</td>
            <td>----</td>
-           <td>42</td>
            <td>0</td>
+           <td>42</td>
            <td>29</td>
            <td>28</td>
        </tr>
 </table>
 
- ### The Best selected design is 1.  
+ ### The Best selected design is 2.  
 # Justification:
 <table>
         <tr>
