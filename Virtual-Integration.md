@@ -1,1 +1,1 @@
-image;
+# Assembly of entire system:
