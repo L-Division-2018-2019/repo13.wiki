@@ -1,0 +1,28 @@
+# Building Phase:-
+##  Subsystem Name:Rolling system
+### Fabrication Plan:
+
+Things required
+* 1)nylon rod of 22 cm length
+* 2)aluminium rod(7 mm)-2 pieces each of length 6 cm
+* 3)foam board (21×27 cm) -3 mm thickness
+* 4)gears-2(5 mm)
+* 5)nuts and bolts
+* 6)aluminium Chanel-(Length-29 cm(.
+
+
+ ## Process
+First drill the holes of 7 mm diameter at both ends of rollers,then attach aluminium rod at both the ends of rollers .
+
+## Subsystem-integration
+A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Then exactly at half of the distance measured from end of the foam sheet,fix rollers.At the end of the roller,fix 30 rpm DC motor to base part using motor clamp and nuts and bolts.Then fix gears to the shaft of DC motor using nuts and bolts.Then fix another gear at one end of the rod which is connected to rollers.
+
+## System interaction
+* Data-interaction:-data is given to DC motor through arduino.so as to control rotation of rollers.
+
+* Material interaction:-paper is fed to the rollers.
+
+* Energy interaction:-energy is supplied to the rollers through the adaptar.
+
+
+# Testing Phase:-
