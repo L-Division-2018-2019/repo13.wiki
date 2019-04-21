@@ -14,9 +14,6 @@ Things required
  ## Process
 First drill the holes of 7 mm diameter at both ends of rollers,then attach aluminium rod at both the ends of rollers .
 
-## Subsystem-integration
-A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Then exactly at half of the distance measured from end of the foam sheet,fix rollers.At the end of the roller,fix 30 rpm DC motor to base part using motor clamp and nuts and bolts.Then fix gears to the shaft of DC motor using nuts and bolts.Then fix another gear at one end of the rod which is connected to rollers.
-
 ## System interaction
 * Data-interaction:-data is given to DC motor through arduino.so as to control rotation of rollers.
 
@@ -25,4 +22,5 @@ A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Th
 * Energy interaction:-energy is supplied to the rollers through the adaptar.
 
 
-
+## Subsystem-integration
+A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Then exactly at half of the distance measured from end of the foam sheet,fix rollers.At the end of the roller,fix 30 rpm DC motor to base part using motor clamp and nuts and bolts.Then fix gears to the shaft of DC motor using nuts and bolts.Then fix another gear at one end of the rod which is connected to rollers.
