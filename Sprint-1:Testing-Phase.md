@@ -1,1 +1,1 @@
-Roller is able to rotate in clockwise and anticlockwise direction.
+Roller is able to rotate in clockwise and anticlockwise direction.It is also able to process the paper in systematic way.
