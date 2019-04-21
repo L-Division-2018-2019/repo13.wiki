@@ -1,1 +1,1 @@
-1:-Roller is able to rotate in clockwise and anticlockwise direction
+Roller is able to rotate in clockwise and anticlockwise direction.
