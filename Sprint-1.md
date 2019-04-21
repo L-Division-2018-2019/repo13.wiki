@@ -3,12 +3,12 @@
 ### Fabrication Plan:
 
 Things required
-* 1)nylon rod of 22 cm length
-* 2)aluminium rod(7 mm)-2 pieces each of length 6 cm
-* 3)foam board (21×27 cm) -3 mm thickness
-* 4)gears-2(5 mm)
-* 5)nuts and bolts
-* 6)aluminium Chanel-(Length-29 cm(.
+* 1)Nylon rod of 22 cm length
+* 2)Aluminium rod(7 mm)-2 pieces each of length 6 cm
+* 3)Foam board (21×27 cm) -3 mm thickness
+* 4)Gears-2(5 mm)
+* 5)Nuts and bolts
+* 6)Aluminium Chanel-(Length-29 cm).
 
 
  ## Process
