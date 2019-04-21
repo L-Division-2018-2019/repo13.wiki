@@ -4,7 +4,7 @@
 Things required
 
 
-## System interaction :-
+## Sub-System interaction :-
 Data interaction:-Data is sent to DC motor through arduino.
 
 Material interaction:-paper processed through rollers is sent for cutting purpose.
