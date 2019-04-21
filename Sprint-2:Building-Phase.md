@@ -1,7 +1,7 @@
 # Building phase
 # Subsystem Name-cutting system
 ## Fabrication plan:-
-Things required
+## Things required
 1)aluminium Chanel(8mm)
 2)aluminium hollow pipe
 3)nuts and bolts
@@ -11,7 +11,7 @@ Things required
 7)pulley 2
 8)belt
 
-Process
+## Process
 Drill 2 hols of 8 mm diameter on both aluminium channels and pass both aluminium hollow pipeS through both the hols.and fix them by using nuts and bolts.Drill a hole on blade of 3mm diameter and fix it to the slider part using nuts and bolts
 Attach slider part to both of aluminium rods.Check whether the slider part slides linearly through both the rods.Drill a holes on both of aluminium channels in order to attach pulley.
 
