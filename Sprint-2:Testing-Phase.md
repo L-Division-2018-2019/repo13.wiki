@@ -1,1 +1,1 @@
-1
+1 when power source is on DC motor rotates in required direction as a result of which slider moves back and forth.Hence the paper is cut through linear motion of blade. 
