@@ -8,11 +8,11 @@
 4)L clamp-(2)
 5)Blade
 6)Slider part
-7)Pulley-(2)
-8)Belt
+7)Timing Pulley-(2)
+8)Timing Belt
 
 ## Process
-Drill 2 hols of 8 mm diameter on both aluminium channels and pass both aluminium hollow pipes through both the hols.and fix them by using nuts and bolts.Drill a hole on blade of 3 mm diameter and fix it to the slider part using nuts and bolts
+Drill 2 holes of 8 mm diameter on both aluminium channels and pass both aluminium hollow pipes through both the hols.and fix them by using nuts and bolts.Drill a hole on blade of 3 mm diameter and fix it to the slider part using nuts and bolts
 Attach slider part to both of aluminium rods.Check whether the slider part slides linearly through both the rods.Drill a holes on both of aluminium channels in order to attach pulley.
 
 
