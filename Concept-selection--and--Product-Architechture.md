@@ -237,6 +237,8 @@
 ![](https://user-images.githubusercontent.com/46966547/53683855-f718da80-3d2b-11e9-80aa-0bca4e8387b0.PNG)
 
 # Interaction Details:
+
+
 ## Rolling system
 <table>
        <tr>
@@ -271,6 +273,9 @@ Rollers and blades interact with each other through material(paper) and spatial 
 while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino, after user input it gets transferred to d.c motor in order to drive rollers.
 
 
+
+
+
 ## Validating system 
  <table>
       <tr>
@@ -303,10 +308,13 @@ while rolling system and validating system have energy interaction .Because the 
 ## Explanation:
 Validation system has energy interaction with rolling system ,while it has only data as well energy interaction with paper cutting system.
 
+
+
+
+
+Cutting System
+
 <table>
- <tr>
-           <th>Cutting system</th>
-       </tr>
        <tr>
            <th>            </th>
            <th>Rolling system</th>
