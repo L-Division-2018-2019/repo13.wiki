@@ -326,19 +326,16 @@ while rolling system and validating system have energy interaction .Because the 
        </tr>
        <tr>
            <th>            </th>
-           <th>Sensing system</th>
            <th>Rolling system</th>
            <th>Cutting system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
           <td> 1 </td>
-          <td> 1 </td>
           <td>  1 </td>
      </tr>
      <tr>
           <td>Data interaction</td>
-          <td> 0 </td>
           <td> 0 </td>
           <td> 1 </td>
      </tr>
@@ -346,18 +343,16 @@ while rolling system and validating system have energy interaction .Because the 
           <td>Material interaction</td>
           <td> 0 </td>
           <td> 0 </td>
-          <td> 0 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
-          <td> 0 </td>
           <td> 0 </td>
           <td> 0 </td>
      </tr>
 </table>
 
 ## Explanation:
-Validation system has energy interaction with rolling system ,and with sensing system ,while it has only data as well energy interaction with paper cutting system.
+Validation system has energy interaction with rolling system ,while it has only data as well energy interaction with paper cutting system.
 
 <table>
  <tr>
@@ -365,39 +360,34 @@ Validation system has energy interaction with rolling system ,and with sensing s
        </tr>
        <tr>
            <th>            </th>
-           <th>Sensing system</th>
            <th>Rolling system</th>
            <th>Validating system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
           <td> 0 </td>
-          <td> 0 </td>
           <td> 1 </td>
      </tr>
      <tr>
           <td>Data interaction</td>
-          <td> 0 </td>
           <td> 0 </td>
           <td> 1 </td>
      </tr>
      <tr>
           <td>Material interaction</td>
           <td> 1 </td>
-          <td> 1 </td>
           <td> 0 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
-          <td> 1 </td>
           <td> 0 </td>
           <td> 0 </td>
      </tr>
 </table>
 
 ## Explanation:
-  Paper cutting system has material as well as spatial interaction with sensing system .While it has material interaction with rolling system.
-  lastly paper cutting system has energy and data interaction with paper cutting system. 
+   cutting system has material interaction with rolling system.
+  and it has energy and data interaction with paper cutting system. 
 
 
      
