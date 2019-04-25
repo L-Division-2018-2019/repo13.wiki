@@ -232,7 +232,7 @@
 </table>
 
 
-## Function tree Vs components
+## Function tree Vs component Hierarchy:
 
 ![](https://user-images.githubusercontent.com/46966547/53683855-f718da80-3d2b-11e9-80aa-0bca4e8387b0.PNG)
 
@@ -312,7 +312,7 @@ Validation system has energy interaction with rolling system ,while it has only 
 
 
 
-Cutting System
+## Cutting System
 
 <table>
        <tr>
@@ -343,7 +343,7 @@ Cutting System
 </table>
 
 ## Explanation:
-   cutting system has material interaction with rolling system and it has energy and data interaction Validating system. 
+ Cutting system has material interaction with rolling system and it has energy and data interaction Validating system. 
 
 
      
