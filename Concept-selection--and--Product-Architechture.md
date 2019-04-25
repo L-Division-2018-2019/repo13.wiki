@@ -270,8 +270,8 @@
 </table>
 
 ## Explanation:
-Rollers and blades interact with each other through material(paper) and spatial interaction .Because both the sub systems rolling system and paper cutting system have one degree of freedom.
-while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino after user input it gets transferred to stepper motors in order to drive rollers.  
+Rollers and blades interact with each other through material(paper) and spatial interaction .
+while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino, after user input it gets transferred to d.c motor in order to drive rollers.  
  <table>
        <tr>
            <th>Validating system</th>
@@ -338,8 +338,7 @@ Validation system has energy interaction with rolling system ,while it has only 
 </table>
 
 ## Explanation:
-   cutting system has material interaction with rolling system.
-  and it has energy and data interaction Validating system. 
+   cutting system has material interaction with rolling system and it has energy and data interaction Validating system. 
 
 
      
