@@ -271,12 +271,12 @@
 
 ## Explanation:
 Rollers and blades interact with each other through material(paper) and spatial interaction .
-while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino, after user input it gets transferred to d.c motor in order to drive rollers.  
+while rolling system and validating system have energy interaction .Because the energy that is obtained from Arduino, after user input it gets transferred to d.c motor in order to drive rollers.
+
+
+## Validating system 
  <table>
-       <tr>
-           <th>Validating system</th>
-       </tr>
-       <tr>
+      <tr>
            <th>            </th>
            <th>Rolling system</th>
            <th>Cutting system</th>
