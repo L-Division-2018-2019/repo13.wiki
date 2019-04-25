@@ -237,11 +237,8 @@
 ![](https://user-images.githubusercontent.com/46966547/53683855-f718da80-3d2b-11e9-80aa-0bca4e8387b0.PNG)
 
 # Interaction Details:
-
+## Rolling system
 <table>
-      <tr>
-           <th> Rolling system</th>
-       </tr>
        <tr>
            <th>            </th>
            <th>Validating system</th>
