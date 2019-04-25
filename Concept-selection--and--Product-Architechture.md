@@ -219,19 +219,15 @@
        </tr>
        <tr>
            <td>1</td>
-           <td>Sensing system</td>
-       </tr>
-       <tr>
-           <td>2</td>
            <td>Rolling system</td>
        </tr>
         <tr>
-           <td>3</td>
+           <td>2</td>
            <td>Validating system</td>
        </tr>
         <tr>
-           <td>4</td>
-           <td>cutting system(crank and rod mechanism)</td>
+           <td>3</td>
+           <td>cutting system(Belt -Pulley Mechanism)</td>
        </tr>
 </table>
 
@@ -241,45 +237,6 @@
 ![](https://user-images.githubusercontent.com/46966547/53683855-f718da80-3d2b-11e9-80aa-0bca4e8387b0.PNG)
 
 # Interaction Details:
-<table>
-       <tr>
-           <th> Sensing system</th>
-       </tr>
-       <tr>
-           <th>            </th>
-           <th>Rolling system</th>
-           <th>Validating system</th>
-           <th>cutting system</th>
-      </tr>
-      <tr>
-          <td>Energy interaction</td>
-          <td> 0 </td>
-          <td> 1 </td>
-          <td> 0 </td>
-     </tr>
-     <tr>
-          <td>Data interaction</td>
-          <td> 0 </td>
-          <td> 0 </td>
-          <td> 0 </td>
-     </tr>
-     <tr>
-          <td>Material interaction</td>
-          <td> 1 </td>
-          <td> 0 </td>
-          <td> 0 </td>
-     </tr>
-     <tr>
-          <td>Spatial interaction</td>
-          <td> 0 </td>
-          <td> 0 </td>
-          <td> 0 </td>
-     </tr>
-</table>
-
-## Explanation:
-Sensing system interacts with rolling system through material point of view because first papers are sensed through sensors then they are processed to rolling system(rollers).
-while energy interaction exists between sensing system and validation system i.e electrical energy gets transferred .paper cutting system and sensing system interact with each other through material(paper).   
 
 <table>
       <tr>
@@ -287,13 +244,11 @@ while energy interaction exists between sensing system and validation system i.e
        </tr>
        <tr>
            <th>            </th>
-           <th>Sensing system</th>
            <th>Validating system</th>
            <th>Cutting system</th>
       </tr>
       <tr>
           <td>Energy interaction</td>
-          <td> 0 </td>
           <td> 1 </td>
           <td> 0 </td>
      </tr>
@@ -301,17 +256,14 @@ while energy interaction exists between sensing system and validation system i.e
           <td>Data interaction</td>
           <td> 0 </td>
           <td> 0 </td>
-          <td> 0 </td>
      </tr>
      <tr>
           <td>Material interaction</td>
-          <td> 1 </td>
           <td> 0 </td>
           <td> 1 </td>
      </tr>
      <tr>
           <td>Spatial interaction</td>
-          <td> 1 </td>
           <td> 0 </td>
           <td> 0 </td>
      </tr>
@@ -387,7 +339,7 @@ Validation system has energy interaction with rolling system ,while it has only 
 
 ## Explanation:
    cutting system has material interaction with rolling system.
-  and it has energy and data interaction with paper cutting system. 
+  and it has energy and data interaction Validating system. 
 
 
      
