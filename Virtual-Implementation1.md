@@ -20,6 +20,7 @@
 ![](https://user-images.githubusercontent.com/46916791/56867366-f043d680-6a01-11e9-98b7-bb4055b78c30.PNG)
 # Validating system
 ## Flowchart
+![](https://user-images.githubusercontent.com/46916791/56867814-baa1ec00-6a07-11e9-96a2-6878910d55b9.PNG)
 ## circuit Diagram
 ## Bill of Materials
 ![](https://user-images.githubusercontent.com/46916791/56867774-1ae45e00-6a07-11e9-9cdb-0126cf265595.PNG)
