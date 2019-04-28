@@ -14,4 +14,5 @@
 ![](https://user-images.githubusercontent.com/46916791/56867305-482e0d80-6a01-11e9-9464-2e067db77f93.PNG)
 ## Flowchart
 ## Circuit Diagram
+![](https://user-images.githubusercontent.com/46916791/56867334-9ba05b80-6a01-11e9-8ca7-15c082b69ede.PNG)
 ## Bill of Materials
