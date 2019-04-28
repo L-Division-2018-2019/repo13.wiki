@@ -10,7 +10,7 @@ The implemented  solution is feasible.It can be implemented easily using common 
 
 # Future scope:
 Paper cutting machine is a very useful machine.Nowadays it's been frequently used in schools,workplaces,industries etc.
-This machine serves as a useful tool for cutting the paper with great ease and with proper dimensions.
+This machine serves as a useful tool for cutting the paper with great ease and with proper dimensions.This machine also finds it's use in almost all the sections of society in Future days.
 
 
 
