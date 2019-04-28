@@ -16,3 +16,4 @@
 ## Circuit Diagram
 ![](https://user-images.githubusercontent.com/46916791/56867334-9ba05b80-6a01-11e9-8ca7-15c082b69ede.PNG)
 ## Bill of Materials
+![](https://user-images.githubusercontent.com/46916791/56867366-f043d680-6a01-11e9-98b7-bb4055b78c30.PNG)
