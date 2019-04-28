@@ -12,3 +12,5 @@
 ![](https://user-images.githubusercontent.com/46916791/56867244-c9d16b80-6a00-11e9-97b0-03e1c34c87c8.PNG)
 # Cutting system
 ## Flowchart
+## Circuit Diagram
+## Bill of Materials
