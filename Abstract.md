@@ -5,7 +5,7 @@ The old tradition of cutting the paper is by making use of scissors or blades.Th
 
 
 # Overview of the solution:-
-The implemented  solution is feasible.It can be implemented easily using common resources that are available in the stores easily.
+The implemented  solution is feasible.It can be implemented easily using common resources that are available in the stores easily.By making use of such machines one can cut the paper easily with proper dimensions.This machine consists of two D.C motors.One of the motor helps in rolling of paper in proper way and another one is connected to pulley which will cut the paper using Belt -Pulley mechanism. The rotary motion of the motor is converted to Linear motion.The blade is connected to one end of the Belt.Thus this kind of motion can be used in order to cut the paper.
 
 
 # Future scope:
