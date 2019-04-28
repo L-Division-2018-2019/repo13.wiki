@@ -130,7 +130,7 @@ list of objectives in the decreasing value of importance is:
 
 
 # Problem definition version 1.2:
-"Design a machine which is portable,affordable and user-friendly.In addition to that it should be able to cut 1 sheets of paper at a time .The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-"
+"Design a machine which is portable,affordable and user-friendly.In addition to that it should be able to cut 1 sheets of paper at a time .The weight of the machine should not exceed 7 kgs and the cost of machine should not exceed Rs.4000/-"
 
 
 
