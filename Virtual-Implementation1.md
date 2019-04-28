@@ -10,3 +10,5 @@
 ![](https://user-images.githubusercontent.com/46916791/56867101-f84e4700-69fe-11e9-899f-0f1a7384816a.PNG)
 ## Bill of Materials
 ![](https://user-images.githubusercontent.com/46916791/56867244-c9d16b80-6a00-11e9-97b0-03e1c34c87c8.PNG)
+# Cutting system
+## Flowchart
