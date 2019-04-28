@@ -1,5 +1,5 @@
 # Problem identified:-
-
+The old tradition of cutting the paper is by making use of scissors or blades.This job requires mechanical power and also it consumes much time.This job can be implemented by making use of paper cutting machine.Thus by doing so one can save time as well as energy.Nowadays this type of machines are gaining lot of popularity due to its unique features.this machine cut the paper with required quantities and proper dimensions.
 
 
 
