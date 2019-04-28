@@ -123,7 +123,7 @@ list of objectives in the decreasing value of importance is:
 
 # list of constraints:
 * The machine is capable of cutting 1 sheet of paper  at a time.
-* The weight of the machine should not exceed 3 kgs.
+* The weight of the machine should not exceed 7 kg.
 * Cost of the machine should not exceed Rs.4000/
 
 
@@ -137,9 +137,6 @@ list of objectives in the decreasing value of importance is:
 
 ## List of Functions:
 * The machine should cut the paper at given interval of time.
-* The machine should be able to sense the paper sheets as soon as inserted.
-* The machine should alert(display message) the user if the inserted paper exceeds the           
-  capacity  of the machine.
 * The machine should ask the user about the length and number of pieces of paper that has to be cut.
 * The machine should display message once the process is done.
    
@@ -148,7 +145,7 @@ list of objectives in the decreasing value of importance is:
 
 
 # Problem definition version 1.3:
-"Design a machine which is portable,affordable and user-friendly.It should be able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 3 kgs and the cost of machine should not exceed Rs.4000/-.It should possess the ability  to sense the paper sheets as soon as inserted.Further it should display message to the user if the inserted paper exceeds the  capacity  of the machine and it should ask the user regarding the length and number of pieces of paper that has to be cut.Once the process is done it should display message to the user."
+"Design a machine which is portable,affordable and user-friendly.It should be able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 7 kgs and the cost of machine should not exceed Rs.4000/-. Further it should display message to the user if the inserted paper exceeds the  capacity  of the machine and it should ask the user regarding the length and number of pieces of paper that has to be cut.Once the process is done it should display message to the user."
 
 
 
