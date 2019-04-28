@@ -2,14 +2,14 @@
 # Subsystem Name-Cutting system
 ## Fabrication plan:-
 ## Things required
-1)Aluminium Chanel(8mm)
-2)Aluminium hollow pipe
-3)Nuts and bolts
-4)L clamp-(2)
-5)Blade
-6)Slider part
-7)Timing Pulley-(2)
-8)Timing Belt
+1. 1)Aluminium Channel(8mm)
+1. 2)Aluminium hollow pipe
+1. 3)Nuts and bolts
+1. 4)L clamp-(2)
+1. 5)Blade
+1. 6)Slider part
+1. 7)Timing Pulley-(2)
+1. 8)Timing Belt
 
 ## Process
 Drill 2 holes of 8 mm diameter on both aluminium channels and pass both aluminium hollow pipes through both the hols.and fix them by using nuts and bolts.Drill a hole on blade of 3 mm diameter and fix it to the slider part using nuts and bolts
