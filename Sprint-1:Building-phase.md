@@ -27,25 +27,25 @@ A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Th
 
 
 ## Program:
-int motorpin=11
-int motorpin=12
-void setup()
-{
-   serial.begin(9600)
-   pinMode(11,OUTPUT)
-   pinMode(12,OUTPUT)
+* int motorpin=11
+* int motorpin=12
+* void setup()
+* {
+*    serial.begin(9600)
+*    pinMode(11,OUTPUT)
+*    pinMode(12,OUTPUT)
 
-}
+* }
 
-void loop()
-{
-   digitalwrite(11,LOW)
-   digitalwrite(12,HIGH)
-   delay(4000)
-   digitalwrite(11,LOW)
-   digitalwrite(12,LOW)
-   delay(8000)
-}
+* void loop()
+* {
+*    digitalwrite(11,LOW)
+*    digitalwrite(12,HIGH)
+*    delay(4000)
+*    digitalwrite(11,LOW)
+*    digitalwrite(12,LOW)
+*    delay(8000)
+* }
 
    
    
