@@ -11,6 +11,8 @@
 ![](https://user-images.githubusercontent.com/46916791/56867244-c9d16b80-6a00-11e9-97b0-03e1c34c87c8.PNG)
 # Cutting system
 ![](https://user-images.githubusercontent.com/46916791/56867305-482e0d80-6a01-11e9-9464-2e067db77f93.PNG)
+## Flowchart
+![](https://user-images.githubusercontent.com/46916791/56887811-292a8c80-6a90-11e9-81fc-fc7b6cb5303e.PNG)
 #  Circuit Diagram
 ![](https://user-images.githubusercontent.com/46916791/56886939-d223b800-6a8d-11e9-853d-dacc32ad6f75.PNG)
 
