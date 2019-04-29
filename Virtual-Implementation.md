@@ -11,9 +11,8 @@
 ![](https://user-images.githubusercontent.com/46916791/56867244-c9d16b80-6a00-11e9-97b0-03e1c34c87c8.PNG)
 # Cutting system
 ![](https://user-images.githubusercontent.com/46916791/56867305-482e0d80-6a01-11e9-9464-2e067db77f93.PNG)
-#  Flowchart
+#  Circuit Diagram
 ![](https://user-images.githubusercontent.com/46916791/56886939-d223b800-6a8d-11e9-853d-dacc32ad6f75.PNG)
-# Circuit Diagram
-![](https://user-images.githubusercontent.com/46916791/56867334-9ba05b80-6a01-11e9-8ca7-15c082b69ede.PNG)
+
 # Bill of Materials
 ![](https://user-images.githubusercontent.com/46916791/56867366-f043d680-6a01-11e9-98b7-bb4055b78c30.PNG)
