@@ -6,7 +6,7 @@
 ![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(19).png)
 
 #  Circuit Diagram
-![](https://user-images.githubusercontent.com/46916791/56867101-f84e4700-69fe-11e9-899f-0f1a7384816a.PNG)
+![](https://user-images.githubusercontent.com/46916791/56886849-9557c100-6a8d-11e9-9453-a64afee82039.PNG)
 #  Bill of Materials
 ![](https://user-images.githubusercontent.com/46916791/56867244-c9d16b80-6a00-11e9-97b0-03e1c34c87c8.PNG)
 # Cutting system
