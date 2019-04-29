@@ -24,3 +24,28 @@ First drill the holes of 7 mm diameter at both ends of rollers,then attach alumi
 
 ## Subsystem-Integration
 A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Then exactly at half of the distance measured from end of the foam sheet,fix rollers.At the end of the roller,fix 30 rpm DC motor to base part using motor clamp and nuts and bolts.Then fix gears to the shaft of DC motor using nuts and bolts.Then fix another gear at one end of the rod which is connected to rollers.
+
+
+## Program:
+int motorpin=11
+int motorpin=12
+void setup()
+{
+   serial.begin(9600)
+   pinMode(11,OUTPUT)
+   pinMode(12,OUTPUT)
+
+}
+
+void loop()
+{
+   digitalwrite(11,LOW)
+   digitalwrite(12,HIGH)
+   delay(4000)
+   digitalwrite(11,LOW)
+   digitalwrite(12,LOW)
+   delay(8000)
+}
+
+   
+   
