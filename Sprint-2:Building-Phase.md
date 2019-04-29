@@ -32,3 +32,33 @@ Attach entire setup to the base part using L clamp and nuts and bolts.Attach foa
 
 
 
+## Program:
+
+* int motorpin=9
+* int motorpin=10
+* void setup()
+* {
+*   serial.begin(9600)
+*   pinMode(9,OUTPUT)
+*   pinMode(10,OUTPUT)
+* }
+
+
+* void loop()
+* {
+*    digitalwrite(9,LOW)
+*    digitalwrite(10,HIGH)
+*    delay(6000)
+     digitalwrite(9,LOW)
+*    digitalwrite(10,LOW)
+*    delay(1000)
+     digitalwrite(9,HIGH)
+*    digitalwrite(10,LOW)
+*    delay(6000)
+     digitalwrite(9,LOW)
+*    digitalwrite(10,LOW)
+*    delay(1000)
+  }
+
+ 
+  
