@@ -49,16 +49,16 @@ Attach entire setup to the base part using L clamp and nuts and bolts.Attach foa
 *    digitalwrite(9,LOW)
 *    digitalwrite(10,HIGH)
 *    delay(6000)
-     digitalwrite(9,LOW)
+*    digitalwrite(9,LOW)
 *    digitalwrite(10,LOW)
 *    delay(1000)
-     digitalwrite(9,HIGH)
+*    digitalwrite(9,HIGH)
 *    digitalwrite(10,LOW)
 *    delay(6000)
-     digitalwrite(9,LOW)
+*    digitalwrite(9,LOW)
 *    digitalwrite(10,LOW)
 *    delay(1000)
-  }
+*   }
 
  
   
