@@ -47,6 +47,6 @@ A foam sheet of 3 mm thickness is attached to aluminium channel to both ends .Th
 *    delay(8000)
 * }
 
-## Image   
+## Rolling system image   
 ![](https://user-images.githubusercontent.com/46916791/56883555-ad771280-6a84-11e9-97f7-89516fd2aa0e.PNG)
    
