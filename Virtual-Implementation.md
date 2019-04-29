@@ -14,7 +14,6 @@
 ## Flowchart
 ![](https://user-images.githubusercontent.com/46916791/56887811-292a8c80-6a90-11e9-81fc-fc7b6cb5303e.PNG)
 #  Circuit Diagram
-![](https://user-images.githubusercontent.com/46916791/56886939-d223b800-6a8d-11e9-853d-dacc32ad6f75.PNG)
-
+![](https://user-images.githubusercontent.com/46916791/56890125-35b1e380-6a96-11e9-9d58-efefac002ef5.PNG)
 # Bill of Materials
 ![](https://user-images.githubusercontent.com/46916791/56867366-f043d680-6a01-11e9-98b7-bb4055b78c30.PNG)
