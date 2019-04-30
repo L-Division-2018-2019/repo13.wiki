@@ -234,7 +234,7 @@
 
 ## Function tree Vs component Hierarchy:
 
-
+![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(27).png)
 
 # Interaction Details:
 
