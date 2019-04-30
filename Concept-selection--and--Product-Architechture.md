@@ -234,7 +234,7 @@
 
 ## Function tree Vs component Hierarchy:
 
-![](https://user-images.githubusercontent.com/46966547/53683855-f718da80-3d2b-11e9-80aa-0bca4e8387b0.PNG)
+
 
 # Interaction Details:
 
