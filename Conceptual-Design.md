@@ -15,7 +15,7 @@
 * Processing the paper to next unit.
 * Cut the piece of paper and alert the user when process is done.
 
-![](https://user-images.githubusercontent.com/46966547/52838423-afcdff80-3118-11e9-8e5a-a5d833d49c66.PNG)
+![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(24).png)
 
 ## Glass box presentation:
 
