@@ -1,6 +1,6 @@
-# Validating system:
+# Subsystem name: Validating system
 ## Fabrication Plan:
-### Things required:
+## Things required:
  * LCD Display(16*2)
  * Push button
  * IR sensor
