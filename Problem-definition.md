@@ -122,32 +122,29 @@ list of objectives in the decreasing value of importance is:
  "Design a machine which is portable,affordable and user-friendly."
 
 # list of constraints:
-* The machine is capable of cutting 1 sheet of paper  at a time.
-* The weight of the machine should not exceed 7 kg.
+* The machine is capable of cutting one piece  of paper  at a time.
+* The weight of the machine should not exceed 2 kg.
 * Cost of the machine should not exceed Rs.4000/
 
 
 
 
 # Problem definition version 1.2:
-"Design a machine which is portable,affordable and user-friendly.In addition to that it should be able to cut 1 sheets of paper at a time .The weight of the machine should not exceed 7 kgs and the cost of machine should not exceed Rs.4000/-"
+"Design a machine which is portable,affordable and user-friendly.In addition to that it should be able to cut one piece  of paper at a time .The weight of the machine should not exceed 2 kgs and the cost of machine should not exceed Rs.4000/-"
 
 
 
 
 ## List of Functions:
-* The machine should cut the paper at given interval of time.
-* The machine should sense the paper as soon as inserted and it should ask the user about the length and number of pieces of paper that has to be cut.
-* The machine should display message once the process is done.
+* The machine should cut the paper at given point of time.
+* The machine should sense the paper as soon as inserted. 
    
 
  
 
 
 # Problem definition version 1.3:
-"Design a machine which is portable,affordable and user-friendly.It should be able to sense paper when inserted ans should be  able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 7 kgs and the cost of machine should not exceed Rs.4000/-. Further it should display message to the user if the inserted paper exceeds the  capacity  of the machine and it should ask the user regarding the length and number of pieces of paper that has to be cut.Once the process is done it should display message to the user."
-
-
+"Design a machine which is portable,affordable and user-friendly.It should be able to sense paper when inserted and should be  able to cut 1 sheet of paper at a time.The weight of the machine should not exceed 2 kg and the cost of machine should not exceed Rs.4000/-. 
 
 
 
