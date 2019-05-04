@@ -12,7 +12,7 @@
 # Cutting system
 ![](https://user-images.githubusercontent.com/46916791/56867305-482e0d80-6a01-11e9-9464-2e067db77f93.PNG)
 ## Flowchart
-![](https://github.com/L-Division-2018-2019/repo13/blob/master/akshay%20cutting%20system%20(3).docx)
+
 #  Circuit Diagram
 ![](https://user-images.githubusercontent.com/46916791/56890125-35b1e380-6a96-11e9-9d58-efefac002ef5.PNG)
 # Bill of Materials
