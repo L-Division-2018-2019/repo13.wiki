@@ -22,7 +22,8 @@
 # Validating system:
 ## Flowchart:
 ![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(43).png)
-# ![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(49).png)circuit diagram
+# circuit diagram
+![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(49).png)
 
 # Bill of materials 
 ![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(47).png) 
