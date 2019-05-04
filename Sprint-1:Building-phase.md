@@ -8,7 +8,7 @@ Things required
 * 3)Foam board (21×27 cm) -3 mm thickness
 * 4)Gears-2(5 mm)
 * 5)Nuts and bolts
-* 6)Aluminium Chanel-(Length-29 cm).
+* 6)Aluminium Channel-(Length-29 cm).
 
 
  ## Process
