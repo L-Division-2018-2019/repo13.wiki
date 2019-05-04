@@ -7,6 +7,8 @@
  * IR sensor
  * Connecting wires
  * Breadboard 440 points.
+ * 12 V Adapter.
+
 
 
 ## Subsystem integration:
@@ -14,7 +16,12 @@
 
 
 ## Subsystem Interaction:
- Data interaction:
+ Data interaction:Data is given to the LCD Display.
+ Material interaction:IR sensor detects the paper when inserted
+ Energy interaction:Energy is supplied to the LCD display,IR Sensor and Push button through 12 V adapter.
+
+
+
 
 
 
