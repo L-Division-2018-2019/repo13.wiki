@@ -1,1 +1,2 @@
 # Testing phase:
+Paper is detected through IR sensor as soon as paper is inserted.Message is displayed on LCD display regarding length and piece of paper that has to be cut through the means of Push buttons.
