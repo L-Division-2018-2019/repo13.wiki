@@ -16,9 +16,13 @@
 
 
 ## Subsystem Interaction:
- Data interaction:Data is given to the LCD Display.
- Material interaction:IR sensor detects the paper when inserted
- Energy interaction:Energy is supplied to the LCD display,IR Sensor and Push button through 12 V adapter.
+ * Data interaction:Data is given to the LCD Display.
+
+
+ * Material interaction:IR sensor detects the paper when inserted.
+
+
+ * Energy interaction:Energy is supplied to the LCD display,IR Sensor and Push button through 12 V adapter.
 
 
 
