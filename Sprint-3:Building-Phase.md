@@ -28,23 +28,23 @@
 
 ## Program:
 *   int Size=0,pieces=0;
-*     lcd.begin(16,2);
+*   lcd.begin(16,2);
 *    while(digitalRead(8)!=0)
 *   {
 *     lcd.setCursor(0,0);
 *     lcd.print("Hello World!");
 *     lcd.setCursor(0,1);
 *     lcd.print("Insert the Paper");
-*     }
+*   }
 *   if(digitalRead(8)==0)
 *   {
 *     lcd.setCursor(0,1);
 *     lcd.print("Paper detected  ");
-*       delay(1000);
-*       lcd.setCursor(0,0);
-*       lcd.print("Length    cm");
-*       lcd.setCursor(0,1);
-*       lcd.print("Cut    Pieces ");
+*     delay(1000);
+*     lcd.setCursor(0,0);
+*     lcd.print("Length    cm");
+*     lcd.setCursor(0,1);
+*     lcd.print("Cut    Pieces ");
 *     for(Size=0;Size>=0;Size++)
 *     {
 *       lcd.setCursor(7,0);
