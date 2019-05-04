@@ -3,7 +3,7 @@
 ![](https://user-images.githubusercontent.com/46916791/56866785-3d707a00-69fb-11e9-9413-9f2d5f324bcd.PNG)
 
 # Flowchart
-![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(39).png)
+
 
 #  Circuit Diagram
 ![](https://user-images.githubusercontent.com/46916791/56890074-09966280-6a96-11e9-9e2e-0183b2723890.PNG)
