@@ -13,6 +13,10 @@
  Connect the pins of LCD display,IR sensor,Push buttons as per the circuit connections using jumper wires(single strand wires) to the breadboard and arduino board.
 
 
+## Subsystem Interaction:
+ Data interaction:
+
+
 
 
 
