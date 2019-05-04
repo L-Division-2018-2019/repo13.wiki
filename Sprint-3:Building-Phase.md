@@ -63,5 +63,5 @@
 *   }
 
 *   }
-# validating system image
+# Validating system image:-
 ![](https://github.com/L-Division-2018-2019/repo13/blob/master/Screenshot%20(55).png)
