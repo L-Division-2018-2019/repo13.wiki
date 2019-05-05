@@ -28,7 +28,7 @@ it features a small,high-powered beam of light that cuts the paper by heating it
 
 
 ## Arduino based paper cutting machine
-These type of systems works by pulling paper by inserting the paper into the machine's body at a given intervals with the help of stepper motor and rollers.an arduino mega consists of both physical programmable circuit board and piece of software,or IDE(integrated development environment) that controls the device along with a pair of stepper drivers.the machine asks the user to enter the number of sheets to be cut and also the length of the paper to be cut.After entering the above details the machine processes the paper through he means of roller followed by paper cutting blade.[2]
+These type of systems works by pulling paper by inserting the paper into the machine's body at a given intervals with the help of stepper motor and rollers.an arduino mega consists of both physical programmable circuit board and piece of software,or IDE(integrated development environment) that controls the device along with a pair of stepper drivers.the machine asks the user to enter the number of sheets to be cut and also the length of the paper to be cut.After entering the above details the machine processes the paper through the means of roller followed by paper cutting blade.[2]
 
 ![](https://user-images.githubusercontent.com/46966547/52321763-5bca6900-29fc-11e9-828c-a9c142476673.PNG)
 
